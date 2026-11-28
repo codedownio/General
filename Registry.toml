@@ -1701,6 +1701,7 @@ some amount of consideration when choosing package names.
 1ca07fb7-a562-5e16-809d-46c0b3e3215e = { name = "Aravis_jll", path = "jll/A/Aravis_jll" }
 1ca51c6a-1b4d-4546-9ae1-53e0a243ab12 = { name = "GAMS", path = "G/GAMS" }
 1cb3b9ac-1ffd-5777-9e6b-a3d42300664d = { name = "IndexableBitVectors", path = "I/IndexableBitVectors" }
+1cb55d97-0cb4-4390-8d6a-9cd22df9b4c4 = { name = "RamboOnDiet", path = "R/RamboOnDiet" }
 1cb5fe60-6b70-416b-9050-039c23a62a10 = { name = "DJUICE", path = "D/DJUICE" }
 1cb69566-e1cf-455f-a587-fd79a2e00f5a = { name = "Wordlegames", path = "W/Wordlegames" }
 1cbe449d-ba56-45e5-b823-2aefb7650dd9 = { name = "ParameterSpace", path = "P/ParameterSpace" }
@@ -10166,6 +10167,7 @@ ad987403-13c5-47b5-afee-0a48f6ac4f12 = { name = "GeoStatsModels", path = "G/GeoS
 ad9a3248-762c-4ade-a843-8f185e2c18ff = { name = "SafetySignalDetection", path = "S/SafetySignalDetection" }
 ada07ce9-609d-4543-9e41-2cdc42bc1f8f = { name = "IsotopeCorrection", path = "I/IsotopeCorrection" }
 ada18822-018e-50a1-bfcc-5047cda99b0e = { name = "AhoCorasickAutomatons", path = "A/AhoCorasickAutomatons" }
+ada38df0-e20e-11ed-02f3-2b4b19c1ec8a = { name = "OMRuntimeExternalC", path = "O/OMRuntimeExternalC" }
 ada5f36f-82d2-4979-8729-2b99ff45c2e1 = { name = "QstarzGPS", path = "Q/QstarzGPS" }
 ada6cbde-b013-4edf-aa94-f6abe8bd6e6b = { name = "Bravais", path = "B/Bravais" }
 adab0226-ee3c-44de-8f2f-393b1bf1e936 = { name = "StipplePivotTable", path = "S/StipplePivotTable" }
@@ -10373,6 +10375,7 @@ b0e16111-6728-43b3-a540-753ecafcbb71 = { name = "TulipaPlots", path = "T/TulipaP
 b0e4dd01-7b14-53d8-9b45-175a3e362653 = { name = "RollingFunctions", path = "R/RollingFunctions" }
 b0e84e9e-02e5-475e-ba3d-15d5a275d7bc = { name = "ProgressMeterLogging", path = "P/ProgressMeterLogging" }
 b0edd99f-a7ca-4aa6-9a1e-a53e8f506046 = { name = "SatelliteToolboxCelestialBodies", path = "S/SatelliteToolboxCelestialBodies" }
+b10394b5-f439-4073-a0c5-e09cb00cf46c = { name = "OMFrontend", path = "O/OMFrontend" }
 b1055ec2-7fd2-11e8-0664-e1e21354bdb9 = { name = "HalfEdges", path = "H/HalfEdges" }
 b1065af9-dcad-4f81-8559-1003c45b126b = { name = "BinnedStatistics", path = "B/BinnedStatistics" }
 b10900d7-caed-426b-ac73-6c8d6f549e92 = { name = "ColorVintner", path = "C/ColorVintner" }
@@ -10777,6 +10780,7 @@ b7d69b34-a827-4671-8cfa-f7e1eec930c7 = { name = "ORTools", path = "O/ORTools" }
 b7df18da-f5d9-4b84-8c87-a215783c94a6 = { name = "PhreeqcRM", path = "P/PhreeqcRM" }
 b7e1c2d3-4f56-4a78-9b01-23c4d5e6f708 = { name = "HardwareLoopCore", path = "H/HardwareLoopCore" }
 b7e1f0a2-3c4d-4e5f-9a0b-1c2d3e4f5a6b = { name = "PureUMFPACK", path = "P/PureUMFPACK" }
+b7e28c5a-4e6f-4d8b-9a1c-5d3e2f1a0b9c = { name = "NLLSModel", path = "N/NLLSModel" }
 b7e775b7-052a-4229-9250-fe08ae90f9c6 = { name = "Webviews", path = "W/Webviews" }
 b7e79332-94ae-5b45-a0a6-65d827bd22db = { name = "HelloWorldFortran_jll", path = "jll/H/HelloWorldFortran_jll" }
 b7ea765e-cbac-4e4a-9b0d-5427cc302506 = { name = "GCIdentifier", path = "G/GCIdentifier" }
@@ -11523,6 +11527,7 @@ c43967c8-f634-5d24-8eab-2867546b366b = { name = "KernelDensityEstimatePlotting",
 c43c736e-a2d1-11e8-161f-af95117fbd1e = { name = "Genie", path = "G/Genie" }
 c43cd20a-c1d7-421d-b487-d45f18ab5186 = { name = "CategoricalMonteCarlo", path = "C/CategoricalMonteCarlo" }
 c442aa85-5626-4e74-944d-fad50fba57b5 = { name = "AdditiveCellCom", path = "A/AdditiveCellCom" }
+c447a127-8502-41e7-ac3e-ce2a12d00bd3 = { name = "VisualRadiometryToolkitIO", path = "V/VisualRadiometryToolkitIO" }
 c4497e51-e72c-4304-bf71-922071a3f507 = { name = "IterativeNelderMead", path = "I/IterativeNelderMead" }
 c4555495-0e8d-488d-8e6a-965ecefe9055 = { name = "WaveguideQED", path = "W/WaveguideQED" }
 c45826ba-8c1e-4a55-8f5e-a4fe57395672 = { name = "MultivariateChebyshev", path = "M/MultivariateChebyshev" }
@@ -12496,6 +12501,7 @@ d4d017d3-3776-5f7e-afef-a10c40355c18 = { name = "ExponentialUtilities", path = "
 d4d167ca-650b-5bdd-911d-0fc9b8119a40 = { name = "Chipmunk_jll", path = "jll/C/Chipmunk_jll" }
 d4d45922-7dca-4708-ac5a-a6dbb0551829 = { name = "RelationshipMatrices", path = "R/RelationshipMatrices" }
 d4e20bd3-38f5-51f3-b39d-16897e8b4820 = { name = "DynACof", path = "D/DynACof" }
+d4e3b9a0-5c1a-4e2b-8f3d-6a7b8c9d0e1f = { name = "MantleFabric", path = "M/MantleFabric" }
 d4e7598c-6ff7-5b24-8fdc-8d1c0c33c9cf = { name = "BSONqs", path = "B/BSONqs" }
 d4e84096-4d6c-49d8-a925-3f99c52ed105 = { name = "ZygoteStructArrays", path = "Z/ZygoteStructArrays" }
 d4e8948d-4b7e-5538-9d15-404f6f0a9070 = { name = "libharu_jll", path = "jll/L/libharu_jll" }
