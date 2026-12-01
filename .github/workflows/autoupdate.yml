@@ -16,7 +16,7 @@ jobs:
     - uses: actions/checkout@v3
       with:
         repository: "CodeDownIO/registry2nix"
-        ref: "ad32fe644a572366d5cf31add2e27d5515597a4b"
+        ref: "de413d6e7901cefbf3a3617e97a01670b5801f5e"
 
     - uses: cachix/install-nix-action@v31
       with:
