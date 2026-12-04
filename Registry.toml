@@ -1012,6 +1012,7 @@ some amount of consideration when choosing package names.
 110b7fcc-6942-4061-a625-86e03d1de7cf = { name = "QUBOConstraints", path = "Q/QUBOConstraints" }
 110c1e60-17ba-4aeb-8cee-444277a6d160 = { name = "GenerativeTopographicMapping", path = "G/GenerativeTopographicMapping" }
 110f5901-8789-45df-852c-04e9fda0ddd7 = { name = "KIMPortableModels", path = "K/KIMPortableModels" }
+1117417e-d6fb-49f6-b48a-789e42697a0a = { name = "MPIStaticCondensations", path = "M/MPIStaticCondensations" }
 1124d457-72a3-5205-9757-36a127c7d0f8 = { name = "MariaDB_Connector_ODBC_jll", path = "jll/M/MariaDB_Connector_ODBC_jll" }
 112af7e5-2028-5602-98a6-a68893324ddc = { name = "PSRDADA_jll", path = "jll/P/PSRDADA_jll" }
 112dcb92-135b-4fff-bdeb-bacebdb79ec0 = { name = "ResizingTools", path = "R/ResizingTools" }
@@ -1596,6 +1597,7 @@ some amount of consideration when choosing package names.
 1a804d9e-d798-534b-a6a9-4525c36f0718 = { name = "FMMLIB2D", path = "F/FMMLIB2D" }
 1a86d166-648f-46fd-af52-fbd54890c8f1 = { name = "UncertainEvidence", path = "U/UncertainEvidence" }
 1a8a6ae1-07e9-4335-83e9-6ca622dd13bc = { name = "Hawkes", path = "H/Hawkes" }
+1a8af304-e408-5ac1-87b5-d1f6ccd95885 = { name = "SandboxVM_jll", path = "jll/S/SandboxVM_jll" }
 1a8b3848-3eb3-4d15-96a5-7a8255f48516 = { name = "MiniMods", path = "M/MiniMods" }
 1a8c2f83-1ff3-5112-b086-8aa67b057ba1 = { name = "Query", path = "Q/Query" }
 1a8df32f-26ad-40b8-8029-212bc012bd57 = { name = "StackOverflow", path = "S/StackOverflow" }
@@ -2051,6 +2053,7 @@ some amount of consideration when choosing package names.
 22c7c615-cf67-4787-b800-cc81b4f1a63f = { name = "GeoGrids", path = "G/GeoGrids" }
 22cc3f58-1757-4700-bb45-2032706e5a8d = { name = "FlashRank", path = "F/FlashRank" }
 22cec73e-a1b8-11e9-2c92-598750a2cf9c = { name = "InitialValues", path = "I/InitialValues" }
+22d6521a-7418-44fc-ab17-e132515cbf79 = { name = "L2ODLL", path = "L/L2ODLL" }
 22d8b318-f366-56fb-a292-a93f7d76c017 = { name = "OAuth", path = "O/OAuth" }
 22d9f318-5e34-4b44-b769-6e3734a732a6 = { name = "RPRMakie", path = "R/RPRMakie" }
 22dd2482-b234-48ce-b849-20a4e029c823 = { name = "TASOPT", path = "T/TASOPT" }
@@ -4747,6 +4750,7 @@ some amount of consideration when choosing package names.
 506f3bee-758e-40a7-86de-9c6e62f9cb49 = { name = "NonparametricCognitiveDiagnosisModel", path = "N/NonparametricCognitiveDiagnosisModel" }
 50771dd1-78b8-490c-a786-5ddc80ce15da = { name = "OpenSSLGroups", path = "O/OpenSSLGroups" }
 5078a376-72f3-5289-bfd5-ec5146d43c02 = { name = "LazyArrays", path = "L/LazyArrays" }
+507959cc-378a-41b5-a287-a6d7388b6dc3 = { name = "ChanceConstraints", path = "C/ChanceConstraints" }
 5080b986-4c76-4669-b5dc-373a41579d5b = { name = "StochasticDiffEqImplicit", path = "S/StochasticDiffEqImplicit" }
 5085b5e1-578a-4bbf-9dfc-2862bf7461c3 = { name = "ZirconGrowth", path = "Z/ZirconGrowth" }
 5087d2c0-5ad2-51de-b1ef-eaf82f0743fd = { name = "IncGammaBeta", path = "I/IncGammaBeta" }
@@ -5835,6 +5839,7 @@ some amount of consideration when choosing package names.
 6320db66-f659-5b09-9a97-e9f7ce0d36e4 = { name = "CSVReader", path = "C/CSVReader" }
 6320efe0-8d16-11e8-2e58-678c92c371c6 = { name = "GeohashHilbert", path = "G/GeohashHilbert" }
 63221d1c-8677-4ff0-9126-0ff0817b4975 = { name = "ShortStrings", path = "S/ShortStrings" }
+632efd68-cd41-4e05-bd25-b86dc2150078 = { name = "Runtests", path = "R/Runtests" }
 633953ab-b710-48ef-9c4e-3b2d1d3d8185 = { name = "GeNIOS", path = "G/GeNIOS" }
 63445ec0-dfd7-4942-b5eb-8dcce790d249 = { name = "AnimalBreedingTools", path = "A/AnimalBreedingTools" }
 6345bf58-7ab3-5e61-945d-7ed95101af62 = { name = "GoogleSparseHash_jll", path = "jll/G/GoogleSparseHash_jll" }
@@ -6509,6 +6514,7 @@ some amount of consideration when choosing package names.
 6e93f119-a087-51f0-a155-b73ce4943121 = { name = "SchwarzChristoffel", path = "S/SchwarzChristoffel" }
 6e960f36-814a-4ceb-8c87-6ab5da0e9bff = { name = "TMscore", path = "T/TMscore" }
 6e973506-4df8-57fe-abc1-d686a44d0ebe = { name = "basil_jll", path = "jll/B/basil_jll" }
+6e9d1228-f2a9-463e-9093-26baa437b5fc = { name = "NewtonJuMP", path = "N/NewtonJuMP" }
 6e9f8158-41af-4c42-b493-3202dfdd0db4 = { name = "VTUFileHandler", path = "V/VTUFileHandler" }
 6ea382ba-d04a-44a2-b811-544bd2aee867 = { name = "MRIGradients", path = "M/MRIGradients" }
 6ea38b10-3220-4105-9032-02c82e619cdd = { name = "Anatta", path = "A/Anatta" }
@@ -7378,6 +7384,7 @@ some amount of consideration when choosing package names.
 7ccca996-40d6-5c2f-be7f-4eb2934af9c4 = { name = "SimpleDifferentialOperators", path = "S/SimpleDifferentialOperators" }
 7ccfa7fd-a424-414a-8759-eb68cf5c9821 = { name = "Damask", path = "D/Damask" }
 7cd05660-c499-409f-9aa8-d8700f4bb051 = { name = "SugarKelp", path = "S/SugarKelp" }
+7cd1219e-1b18-4d4d-a931-ceef91256e6d = { name = "TreeMultiPatch", path = "T/TreeMultiPatch" }
 7cd16168-b42c-5e7d-a585-4f59d326662d = { name = "GeoStatsImages", path = "G/GeoStatsImages" }
 7cd6e41d-e337-45a7-b8fc-acb99a44bf42 = { name = "ReparameterisedDistributions", path = "R/ReparameterisedDistributions" }
 7cdaf598-12e2-40e7-a2cf-eaf488121ec4 = { name = "Pythia", path = "P/Pythia" }
@@ -8277,6 +8284,7 @@ some amount of consideration when choosing package names.
 8c0ede0a-6911-4ca7-83c4-4fa2fa689698 = { name = "MicroUI", path = "M/MicroUI" }
 8c143463-af6f-456f-8aed-72447cb569d2 = { name = "XPORTA", path = "X/XPORTA" }
 8c1589a6-e1d0-11e8-3509-29fca4fccf6a = { name = "ExactWrightFisher", path = "E/ExactWrightFisher" }
+8c219513-6c13-44e5-85c4-1da37bbbae23 = { name = "L2ODC3", path = "L/L2ODC3" }
 8c229dad-8b3a-4031-83d6-73545c88426d = { name = "Vizagrams", path = "V/Vizagrams" }
 8c3ed914-120a-47bd-8d72-56c743732853 = { name = "DPFEHM", path = "D/DPFEHM" }
 8c3f51a0-5c4f-440f-9c08-8c30078f3199 = { name = "Multiverses", path = "M/Multiverses" }
@@ -9628,6 +9636,7 @@ a40fd361-391c-496e-af78-06d474f782f1 = { name = "Scats", path = "S/Scats" }
 a41c8d2e-5322-4c25-8a33-a585bf3f9d32 = { name = "RCCL", path = "R/RCCL" }
 a41e6734-49ce-4065-8b83-aff084c01dfd = { name = "StructuralCausalModels", path = "S/StructuralCausalModels" }
 a4224b96-20e5-5401-805b-05f03f927511 = { name = "Attrs", path = "A/Attrs" }
+a4245980-63c4-46fd-ae8f-26a0db444464 = { name = "L2OSobolev", path = "L/L2OSobolev" }
 a4280ba5-8788-555a-8ca8-4a8c3d966a71 = { name = "BytePairEncoding", path = "B/BytePairEncoding" }
 a42c6b43-640c-4761-b4a8-4f98c31d02e9 = { name = "SimpleDirectedHypergraphs", path = "S/SimpleDirectedHypergraphs" }
 a4336a5c-78bc-4363-8a90-ce3fa9d3abe4 = { name = "ComradeAHMC", path = "C/ComradeAHMC" }
