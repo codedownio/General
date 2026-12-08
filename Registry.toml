@@ -532,6 +532,7 @@ some amount of consideration when choosing package names.
 08f3856d-0b18-48ce-8d4b-10c3630068d6 = { name = "PiecewiseLinearFunctions", path = "P/PiecewiseLinearFunctions" }
 08f4d4ce-cf43-44bb-ad95-9d2d5f413532 = { name = "ClimaLand", path = "C/ClimaLand" }
 08f7bda6-d19a-5869-bd1c-a698fdb2a278 = { name = "FEHM", path = "F/FEHM" }
+08f95cf0-7b3a-59c2-aa8f-7262ade03457 = { name = "Lavapipe_headless_jll", path = "jll/L/Lavapipe_headless_jll" }
 08f9cac3-3b11-4f1c-9d88-d0e81c500f64 = { name = "QMLMakie", path = "Q/QMLMakie" }
 0903f2b2-81ff-5be9-abf7-91be1d67eee8 = { name = "mold_jll", path = "jll/M/mold_jll" }
 0906d627-f1e8-5757-b67e-5a72ed64a995 = { name = "Xorriso_jll", path = "jll/X/Xorriso_jll" }
@@ -1014,6 +1015,7 @@ some amount of consideration when choosing package names.
 110c1e60-17ba-4aeb-8cee-444277a6d160 = { name = "GenerativeTopographicMapping", path = "G/GenerativeTopographicMapping" }
 110f5901-8789-45df-852c-04e9fda0ddd7 = { name = "KIMPortableModels", path = "K/KIMPortableModels" }
 1117417e-d6fb-49f6-b48a-789e42697a0a = { name = "MPIStaticCondensations", path = "M/MPIStaticCondensations" }
+1124617b-a116-4d7c-b92c-90300adeda24 = { name = "DiffSensorFusion", path = "D/DiffSensorFusion" }
 1124d457-72a3-5205-9757-36a127c7d0f8 = { name = "MariaDB_Connector_ODBC_jll", path = "jll/M/MariaDB_Connector_ODBC_jll" }
 112af7e5-2028-5602-98a6-a68893324ddc = { name = "PSRDADA_jll", path = "jll/P/PSRDADA_jll" }
 112dcb92-135b-4fff-bdeb-bacebdb79ec0 = { name = "ResizingTools", path = "R/ResizingTools" }
@@ -3288,6 +3290,7 @@ some amount of consideration when choosing package names.
 37834d88-8936-577c-80c9-1066ecf66832 = { name = "RomanNumerals", path = "R/RomanNumerals" }
 3783bdb8-4a98-5b6b-af9a-565f29a5fe9c = { name = "TableTraits", path = "T/TableTraits" }
 3787371a-436b-4cb0-be6b-e772a55e3ebe = { name = "Strapping", path = "S/Strapping" }
+3789c504-a494-4d33-8a67-74ca98f790ff = { name = "MatrixPermanents", path = "M/MatrixPermanents" }
 3799e836-959c-4c62-a3fe-d89251bd6289 = { name = "GrayCodeIterator", path = "G/GrayCodeIterator" }
 379a43df-f81c-573e-83a6-069eb6c11a71 = { name = "WeightedArrays", path = "W/WeightedArrays" }
 379a6b09-926d-464b-b907-221504e1dab7 = { name = "SimpleTweaks", path = "S/SimpleTweaks" }
@@ -4201,6 +4204,7 @@ some amount of consideration when choosing package names.
 46be3c60-2ac0-4ecc-a73a-6047605e59ae = { name = "HamiltonianExactDiag", path = "H/HamiltonianExactDiag" }
 46c19be6-bce2-539c-96b6-a48c64de3b10 = { name = "EntropicCone", path = "E/EntropicCone" }
 46cd3e9d-64ff-517d-a929-236bc1a1fc9d = { name = "StructuredOptimization", path = "S/StructuredOptimization" }
+46cd6d51-0ffc-4f3e-8453-51dcdd0505cd = { name = "RealOkuboAlgebras", path = "R/RealOkuboAlgebras" }
 46d2c3a1-f734-5fdb-9937-b9b9aeba4221 = { name = "MuladdMacro", path = "M/MuladdMacro" }
 46d52364-bc3b-4fac-a992-eb1d3ef2de15 = { name = "DecisionFocusedLearningAlgorithms", path = "D/DecisionFocusedLearningAlgorithms" }
 46d747a0-b9e1-11e9-14b5-615c73e45078 = { name = "BridgeSDEInference", path = "B/BridgeSDEInference" }
@@ -4414,6 +4418,7 @@ some amount of consideration when choosing package names.
 4a446bee-a8a1-53bd-a908-d1601923a297 = { name = "Monads", path = "M/Monads" }
 4a44c98a-197e-4960-8cf6-d8efe06eb844 = { name = "SentinelTiles", path = "S/SentinelTiles" }
 4a44fe3d-1ec8-44ce-8bb3-142534768756 = { name = "MiniDOAS", path = "M/MiniDOAS" }
+4a488a8a-cb6f-4e41-b17f-f8c1443f9c10 = { name = "BasicPlanarGraphs", path = "B/BasicPlanarGraphs" }
 4a48ec48-d94f-48cc-b069-74d6d3e6e633 = { name = "Blowfish", path = "B/Blowfish" }
 4a48f351-57a6-4416-9ec4-c37015456aae = { name = "PencilFFTs", path = "P/PencilFFTs" }
 4a543033-a920-4921-b9ec-d69f25e1cf2a = { name = "ConfigurationsENV", path = "C/ConfigurationsENV" }
@@ -5982,6 +5987,7 @@ some amount of consideration when choosing package names.
 655565e8-fb53-5cb3-b0cd-aec1ca0647ea = { name = "HarfBuzz_ICU_jll", path = "jll/H/HarfBuzz_ICU_jll" }
 655fdf9c-4522-5e7e-b537-e46a52300ea6 = { name = "DASKR_jll", path = "jll/D/DASKR_jll" }
 6560e86b-c63b-5eb7-baae-f1872a4305ea = { name = "SimradEK60TestData", path = "S/SimradEK60TestData" }
+65629769-74ff-4293-a07c-ae7483a03f6e = { name = "MySRCore", path = "M/MySRCore" }
 65687e93-20ea-45b9-bbc3-ed39219e1d43 = { name = "TerminalClock", path = "T/TerminalClock" }
 656a7065-6f73-6c65-7465-6e646e617262 = { name = "BmlipTeachingTools", path = "B/BmlipTeachingTools" }
 656d14af-56e4-5275-8e68-4e861d7b5043 = { name = "AMGX_jll", path = "jll/A/AMGX_jll" }
@@ -6516,6 +6522,7 @@ some amount of consideration when choosing package names.
 6e696c72-6542-2067-7265-42206c756150 = { name = "AbstractPlutoDingetjes", path = "A/AbstractPlutoDingetjes" }
 6e6cbeda-52ee-45ac-a8dc-908a1b2c6a2c = { name = "EnumSets", path = "E/EnumSets" }
 6e75b9c4-186b-50bd-896f-2d2496a4843e = { name = "ScikitLearnBase", path = "S/ScikitLearnBase" }
+6e7a0f3b-cf71-4857-a6ad-67c765e2dd4a = { name = "DmgPack", path = "D/DmgPack" }
 6e7d3c7c-811f-4696-823f-91ac5a3cab82 = { name = "EuropeanDataFormat", path = "E/EuropeanDataFormat" }
 6e80b5ca-5733-51f9-999e-c18680912812 = { name = "AWSSQS", path = "A/AWSSQS" }
 6e83dbb3-75ca-525b-8ae2-3751f0dd50b4 = { name = "Discretizers", path = "D/Discretizers" }
@@ -13220,6 +13227,7 @@ dfe201cf-525d-5101-8f66-6dc5e2f3b224 = { name = "Objconv_jll", path = "jll/O/Obj
 dfe2c37b-9b3c-58e6-b43e-8bff6111200d = { name = "lovoalign_jll", path = "jll/L/lovoalign_jll" }
 dfeb4ede-c75e-11e9-050d-41ab7a730e9e = { name = "PlanktonIndividuals", path = "P/PlanktonIndividuals" }
 dff2f42d-5506-450f-a8d7-e8287f476a07 = { name = "HnswAnn", path = "H/HnswAnn" }
+dffb7669-8cd4-4628-99dd-7694e356ba37 = { name = "LineCableModels", path = "L/LineCableModels" }
 dffbff30-506a-45ba-b474-e78cc8ad254e = { name = "EngThermBase", path = "E/EngThermBase" }
 e0036ec9-05e5-505d-a6a9-07af41c94861 = { name = "PortfolioOptimisers", path = "P/PortfolioOptimisers" }
 e003fe91-ef5c-401b-a5d0-df7fea4e158d = { name = "FuzzyCognitiveMaps", path = "F/FuzzyCognitiveMaps" }
