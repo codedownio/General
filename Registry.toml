@@ -3200,6 +3200,7 @@ some amount of consideration when choosing package names.
 35f9db7c-caf0-4b8b-9aa8-b55447bc07d3 = { name = "CurrencyAmounts", path = "C/CurrencyAmounts" }
 35fa313e-aa48-52ea-bc82-ddb91c7db87b = { name = "Materials", path = "M/Materials" }
 35fd387a-780d-5580-bc3c-2dd06d6487c2 = { name = "LCIO_jll", path = "jll/L/LCIO_jll" }
+35fe4fa7-061b-484d-9f7a-b826fc0781f2 = { name = "GPUDiscovery", path = "G/GPUDiscovery" }
 36043009-14b3-4068-9fb9-f1e492c92d7d = { name = "MessagePassingRulesApproximations", path = "M/MessagePassingRulesApproximations" }
 36161bb8-d084-4d22-844f-8ce7d076efe9 = { name = "Microstates", path = "M/Microstates" }
 3622129f-02c2-4cbe-8b24-efc8a7759a86 = { name = "PracticalBayesianRegression", path = "P/PracticalBayesianRegression" }
@@ -3331,6 +3332,7 @@ some amount of consideration when choosing package names.
 383c0d22-5f9f-554f-9489-56ea6a7d49ac = { name = "Gnome_themes_extra_jll", path = "jll/G/Gnome_themes_extra_jll" }
 383ca8c5-e4ff-4104-b0a9-f7b279deed53 = { name = "StructuralEquationModels", path = "S/StructuralEquationModels" }
 3843c9a1-1f18-49ff-9d99-1b4c8a8e97ed = { name = "StochasticRounding", path = "S/StochasticRounding" }
+38486723-7c71-48b9-ad12-dc22a86097e8 = { name = "MadNLPCore", path = "M/MadNLPCore" }
 38527215-9240-4c91-a638-d4250620c9e2 = { name = "EmpiricalPotentials", path = "E/EmpiricalPotentials" }
 38540f10-b2f7-11e9-35d8-d573e4eb0ff2 = { name = "CommonSolve", path = "C/CommonSolve" }
 386407dc-74c0-5367-b2ac-4ae54610b78b = { name = "GAP_pkg_cohomolo_jll", path = "jll/G/GAP_pkg_cohomolo_jll" }
@@ -4804,6 +4806,7 @@ some amount of consideration when choosing package names.
 513d1476-22ab-43b1-8671-226bf27d1d59 = { name = "Bip39", path = "B/Bip39" }
 513fda4f-8b2e-59b2-a185-097ac7c26d11 = { name = "Catalyst_jll", path = "jll/C/Catalyst_jll" }
 51474c39-65e3-53ba-86ba-03b1b862ec14 = { name = "LAPACK_jll", path = "jll/L/LAPACK_jll" }
+515440f5-9b45-477f-8bae-317e58dd4532 = { name = "HillFunctions", path = "H/HillFunctions" }
 51556ac3-7006-55f5-8cb3-34580c88182d = { name = "ImageDistances", path = "I/ImageDistances" }
 515b7ef8-bac0-55e1-a220-237e90591ccc = { name = "HilbertSpaceFillingCurve", path = "H/HilbertSpaceFillingCurve" }
 5160dea5-cc57-53b0-be5f-ac191989508a = { name = "EarCut", path = "E/EarCut" }
@@ -5582,6 +5585,7 @@ some amount of consideration when choosing package names.
 5e91a2ef-9aa0-5e70-a688-1b4db15e1463 = { name = "PresentationScheduling", path = "P/PresentationScheduling" }
 5e943eae-10d2-4eb3-ad1e-58d3f2e9614f = { name = "PlutoMonacoEditor", path = "P/PlutoMonacoEditor" }
 5ea003d0-0c30-4e5c-84d5-cc22d8d83890 = { name = "RxEnvironments", path = "R/RxEnvironments" }
+5ea51595-95ef-4a12-8650-2ee25fb241cb = { name = "IntegratedPopulationModels", path = "I/IntegratedPopulationModels" }
 5ea955a8-74dc-49b5-be65-6ee01fc504f7 = { name = "SeqShuffle", path = "S/SeqShuffle" }
 5ead8e6a-226e-4abd-9fac-4ba193e998ab = { name = "SimpleValidations", path = "S/SimpleValidations" }
 5eaeaa69-2339-4f0b-83bf-0f19e045deca = { name = "BasinVolumes", path = "B/BasinVolumes" }
@@ -7355,6 +7359,7 @@ some amount of consideration when choosing package names.
 7c16e180-9f04-11e8-24a6-e7c7f74617b0 = { name = "FastMarching", path = "F/FastMarching" }
 7c1b654f-8326-48fd-8083-965747c58dac = { name = "TCX2Graph", path = "T/TCX2Graph" }
 7c1d4256-1411-5781-91ec-d7bc3513ac07 = { name = "DynamicPolynomials", path = "D/DynamicPolynomials" }
+7c1f0a52-9d3e-4b6a-9f1e-3d2a8c5b7e01 = { name = "RadiometricCamera", path = "R/RadiometricCamera" }
 7c1f3a52-9b8e-4d0a-a6f1-3e5d2c8b9a41 = { name = "ActiveVision", path = "A/ActiveVision" }
 7c1f5dd0-abd1-46fd-a3fe-70b5915849d6 = { name = "FITSTables", path = "F/FITSTables" }
 7c209550-9012-526c-9264-55ba7a78ba2c = { name = "polymake_jll", path = "jll/P/polymake_jll" }
@@ -7831,6 +7836,7 @@ some amount of consideration when choosing package names.
 842347fd-0767-4ff8-b652-76aad5eb0a37 = { name = "ContactImplicitMPC", path = "C/ContactImplicitMPC" }
 84287b9e-b673-4340-bb1d-a334fb11fbd4 = { name = "RootIO", path = "R/RootIO" }
 842c8c75-e601-4f84-b414-b792984ce9c7 = { name = "CyberArkPVWAClient", path = "C/CyberArkPVWAClient" }
+842cab18-bf0f-4590-b351-c56cac5de6ce = { name = "MPIEnsemble", path = "M/MPIEnsemble" }
 842dd82b-1e85-43dc-bf29-5d0ee9dffc48 = { name = "InlineStrings", path = "I/InlineStrings" }
 843dd301-5ab4-451e-a248-fc72ff48def4 = { name = "TelegraphNoise", path = "T/TelegraphNoise" }
 84405b40-1b58-4881-906f-8add004fb729 = { name = "SimulationBasedCalibration", path = "S/SimulationBasedCalibration" }
@@ -12335,6 +12341,7 @@ d14a8603-c872-5ed3-9ece-53e0e82e39da = { name = "MathematicalSystems", path = "M
 d14badfc-0adb-4d57-980e-37858d990fa5 = { name = "InteractiveViz", path = "I/InteractiveViz" }
 d14d998a-9e6b-11e8-16d3-6f2879ea456d = { name = "PredictMDExtra", path = "P/PredictMDExtra" }
 d14f9848-fe58-4297-bd22-c1aba6f3000d = { name = "PDESystemLibrary", path = "P/PDESystemLibrary" }
+d1542b5d-b113-412f-adf4-78ec6fbb7806 = { name = "PiAgentCore", path = "P/PiAgentCore" }
 d1549cb6-e9f4-42f8-98cc-ffc8d067ff5b = { name = "DataFlowTasks", path = "D/DataFlowTasks" }
 d155caf3-1b17-4a40-bb30-7fbeaeeea502 = { name = "LeafOptics", path = "L/LeafOptics" }
 d15fe365-ce7f-450a-828a-7985bd5b681b = { name = "StochasticDiffEqLowOrder", path = "S/StochasticDiffEqLowOrder" }
