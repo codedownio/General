@@ -686,6 +686,7 @@ some amount of consideration when choosing package names.
 0b829d9d-522b-4e79-acc1-14feb8e2795d = { name = "BaseInterfaces", path = "B/BaseInterfaces" }
 0b891c0b-e8e1-4e40-a495-80b72b146dae = { name = "BasisMonteCarlo", path = "B/BasisMonteCarlo" }
 0b8d6067-eb21-45e9-ba5b-895cd2a7ad38 = { name = "CropRootBox", path = "C/CropRootBox" }
+0b8fd38c-6e68-41ee-b4d7-56f7890dc08d = { name = "PiCodingAgent", path = "P/PiCodingAgent" }
 0b91fe84-8a4c-11e9-3e1d-67c38462b6d6 = { name = "DisplayAs", path = "D/DisplayAs" }
 0b99cc74-af0a-4786-be99-594ac14242a4 = { name = "Galley", path = "G/Galley" }
 0ba03b52-44ea-4ae8-ae76-4c95056a1ba8 = { name = "PixelArt", path = "P/PixelArt" }
@@ -1318,6 +1319,7 @@ some amount of consideration when choosing package names.
 16167f82-ea26-5cba-b1de-ed6fd5e30a11 = { name = "VulkanCore", path = "V/VulkanCore" }
 1616d667-7f4b-50a1-9dcc-173d58025fb3 = { name = "TDEP_jll", path = "jll/T/TDEP_jll" }
 1618359f-28d0-421c-9c3d-0705aaf8cc0d = { name = "SeisMakie", path = "S/SeisMakie" }
+161b41f7-ee2f-590d-9572-510c935f4ac1 = { name = "wgpu_native_jll", path = "jll/W/wgpu_native_jll" }
 161f4978-d3bb-4696-90f4-058341551711 = { name = "NeutronTransport", path = "N/NeutronTransport" }
 1621ace8-c1f0-5e32-a05d-ca786afa56c2 = { name = "GALAHAD_jll", path = "jll/G/GALAHAD_jll" }
 1624bea9-42b1-5fc1-afd3-e96f729c8d6c = { name = "ConjugatePriors", path = "C/ConjugatePriors" }
@@ -2981,6 +2983,7 @@ some amount of consideration when choosing package names.
 325db55a-9c6c-5b90-b1a2-ec87e7a38c44 = { name = "WrappedUnions", path = "W/WrappedUnions" }
 32610584-8033-4d12-ab8e-952911879412 = { name = "OctreeBH", path = "O/OctreeBH" }
 3263718b-31ed-49cf-8a0f-35a466e8af96 = { name = "ImplicitDiscreteSolve", path = "I/ImplicitDiscreteSolve" }
+3263ae4e-5c43-4144-9fe6-f32cc2ebbc5a = { name = "LeadingFoil", path = "L/LeadingFoil" }
 3265bcac-820f-4b8a-8cd5-05a71ff46e33 = { name = "MatrixMerge", path = "M/MatrixMerge" }
 32681960-a1b1-40db-9bff-a1ca817385d1 = { name = "CTParser", path = "C/CTParser" }
 326d20a7-0de9-4590-a406-03b1785a0ae5 = { name = "CorvusRegexECMA262", path = "C/CorvusRegexECMA262" }
@@ -5707,6 +5710,7 @@ some amount of consideration when choosing package names.
 608a59af-f2a3-5ad4-90b4-758bdf3122a7 = { name = "ChaosTools", path = "C/ChaosTools" }
 608c6337-0d7d-447f-bb69-0f5674ee3959 = { name = "gRPCServer", path = "G/gRPCServer" }
 608d808f-ff79-47b0-a25d-21f2c9b42853 = { name = "GPUInspector", path = "G/GPUInspector" }
+6090d1d4-0309-4b62-864e-ed0dc7df3575 = { name = "Nunatak", path = "N/Nunatak" }
 609484c3-cba8-5ae9-80ba-2b7881f0da51 = { name = "X42Darc_jll", path = "jll/X/X42Darc_jll" }
 6099a3de-0909-46bc-b1f4-468b9a2dfc0d = { name = "PythonCall", path = "P/PythonCall" }
 609f54d3-8a97-4836-aa37-e3dc8f03ac88 = { name = "InstaRound", path = "I/InstaRound" }
@@ -7126,6 +7130,7 @@ some amount of consideration when choosing package names.
 781a26e1-49f4-409a-8f4c-c3159d78c17e = { name = "MixedModelsExtras", path = "M/MixedModelsExtras" }
 781d2db2-48ae-11ec-81d3-0242ac130003 = { name = "ClimaCache", path = "C/ClimaCache" }
 781d530d-4396-4725-bb49-402e4bee1e77 = { name = "TruncatedStacktraces", path = "T/TruncatedStacktraces" }
+781e6dd1-d25d-4a40-935c-45726c4a1f7d = { name = "BreakpointProfiles", path = "B/BreakpointProfiles" }
 7820620d-95fb-4739-93b3-b0a14dd83f9a = { name = "AgentsPlots", path = "A/AgentsPlots" }
 782397d3-b2e0-4093-86f4-3070b4a5c6bd = { name = "WasmMakie", path = "W/WasmMakie" }
 782cc49c-e073-530d-b5fe-579a70b042cc = { name = "nlcglib_jll", path = "jll/N/nlcglib_jll" }
@@ -7236,6 +7241,7 @@ some amount of consideration when choosing package names.
 79adfba0-1eab-50d9-8528-0589417a2bfe = { name = "AdaptiveRegularization", path = "A/AdaptiveRegularization" }
 79afa230-ca09-11e8-120b-5decf7bf5e25 = { name = "Continuables", path = "C/Continuables" }
 79b45036-8e38-5d04-8f49-b9fb23ff5a0d = { name = "Remark", path = "R/Remark" }
+79c26386-9e08-408e-ae97-6364a471a2ed = { name = "PiDurable", path = "P/PiDurable" }
 79c3fcf7-ab10-4df2-b330-e2e1bedd9b25 = { name = "BakerStreet", path = "B/BakerStreet" }
 79c5424f-e3fe-4f6a-a484-e0e793a8858c = { name = "Fibers", path = "F/Fibers" }
 79c54b7b-7c25-4843-921b-9653a3bc153e = { name = "Ai4EMetaPSE", path = "A/Ai4EMetaPSE" }
@@ -10239,6 +10245,7 @@ ad83bbfc-c153-533a-bb97-700a7db721e0 = { name = "minio_jll", path = "jll/M/minio
 ad8dfdfc-bf80-4d0a-b5f0-e1f877673ab7 = { name = "Bangumis", path = "B/Bangumis" }
 ad8e49fd-fab7-444e-af4a-0daba3b8bf11 = { name = "DuctAPE", path = "D/DuctAPE" }
 ad924a34-1f3f-4025-ae82-e16b6f8ddf61 = { name = "QuantumCircuits", path = "Q/QuantumCircuits" }
+ad925fdb-984f-459a-854d-8ffe66f81286 = { name = "CrowdPhot", path = "C/CrowdPhot" }
 ad987403-13c5-47b5-afee-0a48f6ac4f12 = { name = "GeoStatsModels", path = "G/GeoStatsModels" }
 ad9a3248-762c-4ade-a843-8f185e2c18ff = { name = "SafetySignalDetection", path = "S/SafetySignalDetection" }
 ada07ce9-609d-4543-9e41-2cdc42bc1f8f = { name = "IsotopeCorrection", path = "I/IsotopeCorrection" }
