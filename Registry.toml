@@ -5272,6 +5272,7 @@ some amount of consideration when choosing package names.
 5933d0f4-dc4a-46ce-a189-54b4465bd7a4 = { name = "ConstrainedControl", path = "C/ConstrainedControl" }
 593b3428-ca2f-500c-ae53-031589ec8ddd = { name = "CmdStan", path = "C/CmdStan" }
 593ffa3d-269e-5d81-88bc-c3b6809c35a6 = { name = "CurricularAnalytics", path = "C/CurricularAnalytics" }
+59403ea9-d1c1-4842-95d9-bec9882a0c41 = { name = "CompactStackTraces", path = "C/CompactStackTraces" }
 59420ebe-bdc3-4117-ac89-8393ca9fcf2c = { name = "StateMachines", path = "S/StateMachines" }
 594ad865-6a17-49ee-8f22-76ed020c7c08 = { name = "ORToolsBinaries", path = "O/ORToolsBinaries" }
 594ea493-0a2f-4496-9340-85da5d8e0ddf = { name = "MultiGridBarrier3d", path = "M/MultiGridBarrier3d" }
@@ -5288,6 +5289,7 @@ some amount of consideration when choosing package names.
 59872b50-2c0f-4331-84f7-44577a892ba3 = { name = "AstroConstants", path = "A/AstroConstants" }
 5995e872-983e-498e-9750-1cefbd4fb98d = { name = "SpheroidalWaves", path = "S/SpheroidalWaves" }
 5996c727-abd7-5f74-ae59-138d08b03cd1 = { name = "SharedMimeInfo_jll", path = "jll/S/SharedMimeInfo_jll" }
+5999b5f3-4ffc-4695-817d-461c6e99e3c0 = { name = "Ristretto", path = "R/Ristretto" }
 599c1a8e-b958-11e9-0d14-b1e6b2ecea07 = { name = "LinearMapsAA", path = "L/LinearMapsAA" }
 599de4a1-440e-403d-8b33-ce14758023a2 = { name = "AISCSteel", path = "A/AISCSteel" }
 59abdad9-3cfc-5436-8271-411e8cad6b82 = { name = "pocl_next_jll", path = "jll/P/pocl_next_jll" }
@@ -5751,6 +5753,7 @@ some amount of consideration when choosing package names.
 6133562b-a8e8-5ea3-954b-37642b766dad = { name = "Kriging", path = "K/Kriging" }
 6136c539-28a5-5bf0-87cc-b183200dce32 = { name = "blis_jll", path = "jll/B/blis_jll" }
 613c443e-d742-454e-bfc6-1d7f8dd76566 = { name = "IndexFunArrays", path = "I/IndexFunArrays" }
+614a4c2d-c4df-40cc-95b9-f7070135fec7 = { name = "ADRIAinterfaces", path = "A/ADRIAinterfaces" }
 614afb3a-e278-4863-8805-9959372b9ec2 = { name = "Associations", path = "A/Associations" }
 614b5b81-d4f4-49a2-a05a-ddc182660778 = { name = "PhaseTypeDistributionsFitting", path = "P/PhaseTypeDistributionsFitting" }
 614be32b-d00c-4edb-bd02-1eb411ab5e55 = { name = "MLJIteration", path = "M/MLJIteration" }
@@ -6732,6 +6735,7 @@ some amount of consideration when choosing package names.
 71cc7b0d-25ae-54b3-b08b-36363cca7c2f = { name = "VMEC_jll", path = "jll/V/VMEC_jll" }
 71ce3a53-bc01-4ee9-b4af-5ce581ee5149 = { name = "Pitches", path = "P/Pitches" }
 71cfaeeb-f3e6-59e7-80b9-1b8c23d8f010 = { name = "RTLSDR", path = "R/RTLSDR" }
+71cfde79-be26-579e-8844-455a9f1970cf = { name = "libedit_jll", path = "jll/L/libedit_jll" }
 71d1d633-e7e8-4a92-83a1-de8814b09ba8 = { name = "SPIRVIntrinsics", path = "S/SPIRVIntrinsics" }
 71d5d903-a9d4-4e03-9846-ef3fdeefd64d = { name = "SimulinkSDIImporter", path = "S/SimulinkSDIImporter" }
 71dbed6d-20b0-48c6-bb22-c3e423edce76 = { name = "MPIAsyncPools", path = "M/MPIAsyncPools" }
@@ -8952,6 +8956,7 @@ some amount of consideration when choosing package names.
 97bc56f7-b146-5eb0-9ba6-f74d48471a93 = { name = "aws_lc_jll", path = "jll/A/aws_lc_jll" }
 97be0fec-884d-58b1-bbbf-0a8836650f3e = { name = "libwinit_jll", path = "jll/L/libwinit_jll" }
 97bfbf95-b26f-4f60-9525-b5a468fedbf5 = { name = "ForecastData", path = "F/ForecastData" }
+97c03b9e-ae33-4d5f-8ece-bcfaf14c1907 = { name = "MultiDimensionalBisectionMethod", path = "M/MultiDimensionalBisectionMethod" }
 97c1335a-c9c5-57fe-bc5d-ec35cebe8660 = { name = "JSExpr", path = "J/JSExpr" }
 97cc5700-e6cb-5ca1-8fb2-7f6b45264ecd = { name = "RNGTest", path = "R/RNGTest" }
 97d36a8d-cc3e-473e-9421-8a7b112c16eb = { name = "TicraUtilities", path = "T/TicraUtilities" }
@@ -12228,6 +12233,7 @@ ce943373-25bb-56aa-8eca-768745ed7b5a = { name = "Qt6ShaderTools_jll", path = "jl
 ce9b04da-6a94-4a97-978a-34bf3f916ed2 = { name = "QUBOPreprocessing", path = "Q/QUBOPreprocessing" }
 cea106d9-e007-5e6c-ad93-58fe2094e9c4 = { name = "Syslogs", path = "S/Syslogs" }
 cea1eb01-d516-5656-afa4-379b7edbcf9a = { name = "H5Zbzip2C_jll", path = "jll/H/H5Zbzip2C_jll" }
+ceac7c84-7fe7-4f4d-bdce-48d96e2bf3cd = { name = "Retiform", path = "R/Retiform" }
 ceb4388c-583f-448d-bb30-00b11e8c5682 = { name = "IsURL", path = "I/IsURL" }
 ceb70bd2-fe3f-44f0-b81f-41608acaf2f2 = { name = "OpenSpiel", path = "O/OpenSpiel" }
 ceb7f16a-07bf-5f4a-9354-b68f01b1610f = { name = "SwitchOnSafety", path = "S/SwitchOnSafety" }
@@ -12821,6 +12827,7 @@ d863d392-0a97-4e78-98d7-4b589335ab15 = { name = "BCBSeriesBR", path = "B/BCBSeri
 d8651ca0-0f93-43a8-b432-4648ccd57c1f = { name = "QuantumAnnealingInterface", path = "Q/QuantumAnnealingInterface" }
 d8677c85-7479-426e-842e-70dedf0c4b34 = { name = "CHMMAIRRa", path = "C/CHMMAIRRa" }
 d86c1dc8-ba26-4c98-b330-3a8efc174d20 = { name = "ActiveSetPursuit", path = "A/ActiveSetPursuit" }
+d86fc70c-de9e-43b7-b4e7-3a87415113cf = { name = "QuantumSatelliteTools", path = "Q/QuantumSatelliteTools" }
 d871067b-d151-416a-b662-b20fedbe94b9 = { name = "MultiOrbitalTightBinding", path = "M/MultiOrbitalTightBinding" }
 d872a56f-244b-5cc9-b574-2017b5b909a8 = { name = "ElectronDisplay", path = "E/ElectronDisplay" }
 d8743f86-864c-46cb-86aa-0ffcaf6e9ed2 = { name = "Binning2D", path = "B/Binning2D" }
@@ -12946,6 +12953,7 @@ daba6828-70d2-4229-869c-b11708ab6c61 = { name = "Mineos", path = "M/Mineos" }
 dabd510a-92a7-54df-aa64-c306dd35554a = { name = "fpzip_jll", path = "jll/F/fpzip_jll" }
 dac988ce-a3dc-42da-8c49-b1e833185731 = { name = "AutoVectors", path = "A/AutoVectors" }
 daca4e5c-8485-4416-9301-671ef5a159db = { name = "SegmentAnything", path = "S/SegmentAnything" }
+dad199e3-5799-4fab-9790-d33d234725f6 = { name = "WebGPU", path = "W/WebGPU" }
 dad2f222-ce93-54a1-a47d-0025e8a3acab = { name = "LLVMExtra_jll", path = "jll/L/LLVMExtra_jll" }
 dad380ae-770c-4f78-bf4f-27055e0f4f18 = { name = "Euclid", path = "E/Euclid" }
 dad468f8-6d63-5d40-b2c4-48631a3ed0cf = { name = "TopicModelsVB", path = "T/TopicModelsVB" }
@@ -13197,6 +13205,7 @@ def0f3ea-0521-5e8c-a7b7-92f0f4873a26 = { name = "LEAN_Community_jll", path = "jl
 def46b05-8f36-4d9e-bd86-05836b3c85d9 = { name = "QuantileNN", path = "Q/QuantileNN" }
 def70c09-f69f-4396-afd1-e8507a6dddbf = { name = "CenteredRBMs", path = "C/CenteredRBMs" }
 defda0c2-6d1f-5f19-8ead-78afca958a10 = { name = "libtapi_jll", path = "jll/L/libtapi_jll" }
+df003e1f-794c-4715-9f1e-ffcc625afe36 = { name = "ADSClient", path = "A/ADSClient" }
 df0093a1-273d-40bc-819a-796ec3476907 = { name = "SpectralIndices", path = "S/SpectralIndices" }
 df0521af-66a0-42b3-822e-f30debbfe642 = { name = "Loraine", path = "L/Loraine" }
 df079cdf-2344-43fe-90b5-fc41d8d26db7 = { name = "SNNUtils", path = "S/SNNUtils" }
@@ -14362,6 +14371,7 @@ f3bd98c0-eb40-45e2-9eb1-f2763262d755 = { name = "POMDPLinter", path = "P/POMDPLi
 f3c20582-38a4-43ca-95fd-b3c95fb7ac78 = { name = "MeanFieldGraph", path = "M/MeanFieldGraph" }
 f3c8d4fe-2f22-401d-8228-e6a01d7a1d02 = { name = "Wilsonloop", path = "W/Wilsonloop" }
 f3c9a48b-9994-415a-a861-0bea7d656b27 = { name = "CoupledElectricMagneticDipoles", path = "C/CoupledElectricMagneticDipoles" }
+f3d06b5a-73e1-4a08-864f-889fa3ac2d81 = { name = "GenericITP", path = "G/GenericITP" }
 f3d103f0-1a5c-5786-832a-e5a97cefde2e = { name = "devspace_jll", path = "jll/D/devspace_jll" }
 f3d7ce31-8807-4b9f-8144-4bd3ed8f0112 = { name = "FourierSpaces", path = "F/FourierSpaces" }
 f3e6a059-199c-4ada-8143-fcefb97e6165 = { name = "NavAbilitySDK", path = "N/NavAbilitySDK" }
@@ -14380,6 +14390,7 @@ f42569b2-8c12-4cce-ba3b-39ee24d84962 = { name = "SubSIt", path = "S/SubSIt" }
 f42792ee-6ffc-4e2a-ae83-8ee2f22de800 = { name = "DDEProblemLibrary", path = "D/DDEProblemLibrary" }
 f42a522c-b487-4f73-ad5a-ad0c3e4a12c8 = { name = "PiccoloPlots", path = "P/PiccoloPlots" }
 f42e9828-16f3-11ed-2883-9126170b272d = { name = "QRCoders", path = "Q/QRCoders" }
+f43605f2-6a53-46c0-aae7-75e1b793f14c = { name = "SimplexAdapt", path = "S/SimplexAdapt" }
 f4388e49-ae39-433b-b921-aa66233e9152 = { name = "MassSpecBioChemicals", path = "M/MassSpecBioChemicals" }
 f43a241f-c20a-4ad4-852c-f6b1247861c6 = { name = "Downloads", path = "D/Downloads" }
 f43ed741-a6f9-429e-acd0-ebbb709d0c2f = { name = "VisualPredictiveControl", path = "V/VisualPredictiveControl" }
