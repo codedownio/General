@@ -698,6 +698,7 @@ some amount of consideration when choosing package names.
 0bbe0808-d418-57ff-bb48-dc0bf000ef4b = { name = "poly2tri_jll", path = "jll/P/poly2tri_jll" }
 0bc52ce7-e54a-4624-bf8b-683aa79224c9 = { name = "MaxEntropyGraphs", path = "M/MaxEntropyGraphs" }
 0bc81568-2411-4001-9bf1-c899fa54f385 = { name = "HAML", path = "H/HAML" }
+0bc90ec8-66ae-4354-8e1d-92c57c2bd2b2 = { name = "CuMadNLP", path = "C/CuMadNLP" }
 0bca4576-84f4-4d90-8ffe-ffa030f20462 = { name = "SciMLBase", path = "S/SciMLBase" }
 0bca4874-a2b8-4dca-bc03-d2d86e344f1f = { name = "PyBoltz", path = "P/PyBoltz" }
 0bcc2ff6-69eb-520d-bede-0374fc5bd2fd = { name = "Bedgraph", path = "B/Bedgraph" }
@@ -2776,6 +2777,7 @@ some amount of consideration when choosing package names.
 2f354839-79df-5901-9f0a-cdb2aac6fe30 = { name = "Pajarito", path = "P/Pajarito" }
 2f3a4f60-c16e-4e75-8ff0-658cff9aee65 = { name = "Juice", path = "J/Juice" }
 2f3db21a-0c85-5023-a422-9ffa9a70cfd3 = { name = "ASL2_jll", path = "jll/A/ASL2_jll" }
+2f3e6290-2e47-47bb-9210-7339612df57d = { name = "FormaGPCore", path = "F/FormaGPCore" }
 2f590f30-ea46-438a-a78d-e5bfe3109704 = { name = "MadNLPGraph", path = "M/MadNLPGraph" }
 2f5b4ea4-0f24-4f3b-80d9-07c43c98ce5f = { name = "RealtimeMusicTheory", path = "R/RealtimeMusicTheory" }
 2f5d96fc-2846-4962-ac8e-40dd2dbd1736 = { name = "Jupyter2Pluto", path = "J/Jupyter2Pluto" }
@@ -4897,6 +4899,7 @@ some amount of consideration when choosing package names.
 52a58d30-3731-5a3f-8361-26ffb4f63669 = { name = "Libksba_jll", path = "jll/L/Libksba_jll" }
 52a73f2b-c786-4122-ad8a-b7fbd35c9081 = { name = "FIFOStreams", path = "F/FIFOStreams" }
 52a89005-cc63-50df-a748-7ef82af009e5 = { name = "Chafa_jll", path = "jll/C/Chafa_jll" }
+52a8b12f-c57c-45e4-b824-48f740bed6d1 = { name = "OptimalControlModels", path = "O/OptimalControlModels" }
 52af6ae1-cfec-4a5a-8e83-9bb6430e515d = { name = "MRICompress", path = "M/MRICompress" }
 52b1e31a-230f-50d6-be04-0f5494ddfff6 = { name = "RationalVectorFitting", path = "R/RationalVectorFitting" }
 52b765d9-9955-43cf-8457-2e847d316e43 = { name = "GIVPOptimizer", path = "G/GIVPOptimizer" }
@@ -4945,6 +4948,7 @@ some amount of consideration when choosing package names.
 538c24c1-4603-4c52-95b4-8ec2751a2ab1 = { name = "TikzMakie", path = "T/TikzMakie" }
 538d9b78-03d6-5ffd-a6a9-17fffddf664e = { name = "dftd4_jll", path = "jll/D/dftd4_jll" }
 538df835-4bef-5bfa-b281-4025a4f7e8ff = { name = "CSFML", path = "C/CSFML" }
+5390b3fb-a76d-4048-847d-bdf1a10c8655 = { name = "Arguably", path = "A/Arguably" }
 53949629-e8ff-437b-b6e7-14da1a85bf25 = { name = "StoppingInterface", path = "S/StoppingInterface" }
 539b6a15-2144-4f08-8574-27224deb4b81 = { name = "ResEE", path = "R/ResEE" }
 539c96f0-2c63-4cb8-98ff-ed862f2fd931 = { name = "KiwiKorean", path = "K/KiwiKorean" }
@@ -9424,6 +9428,7 @@ some amount of consideration when choosing package names.
 9fc261b7-0902-4839-ada8-9390617e313c = { name = "Tethers", path = "T/Tethers" }
 9fc3f58a-c2cc-5bff-9419-6a294fefdca9 = { name = "ForneyLab", path = "F/ForneyLab" }
 9fc549ba-b5d7-49a2-b268-8171e5fb6e89 = { name = "SatelliteToolboxGeomagneticField", path = "S/SatelliteToolboxGeomagneticField" }
+9fc67b1a-0d47-477e-a2ec-8ede70c59fef = { name = "Paymos", path = "P/Paymos" }
 9fc9b8dd-f768-5d0d-bb0b-e65961e00eb6 = { name = "Tcl_jll", path = "jll/T/Tcl_jll" }
 9fcb4f73-e569-4ec8-8885-6d676206011b = { name = "ArtificialLandscapes", path = "A/ArtificialLandscapes" }
 9fcbc62e-52a0-44e9-a616-1359a0008194 = { name = "FMIImport", path = "F/FMIImport" }
@@ -13663,6 +13668,7 @@ e62e6a7e-3b2b-4391-b20a-030a7103b929 = { name = "StringMethod", path = "S/String
 e6386f5f-9a8a-5a5d-a605-d2d61207ca5a = { name = "Maxima", path = "M/Maxima" }
 e6388cff-ecff-480c-9b53-83211bf7812a = { name = "Models", path = "M/Models" }
 e63e2b3a-53a6-427d-87f9-f7afaee6e6e3 = { name = "Unishox", path = "U/Unishox" }
+e642cd79-288d-425b-9636-c3779f7594d6 = { name = "Fatrop", path = "F/Fatrop" }
 e64c0356-fa58-4209-b01c-f6c8ed5474f5 = { name = "PlutoTables", path = "P/PlutoTables" }
 e64eaefb-b7d3-45fb-a1e6-d686d91076ba = { name = "Twistronics", path = "T/Twistronics" }
 e6514a50-921c-4af3-9933-d2ed4e901773 = { name = "SIMIlluminationPatterns", path = "S/SIMIlluminationPatterns" }
@@ -14787,6 +14793,7 @@ fb44c06c-c62f-5397-83f5-69249e0a3c8e = { name = "DustExtinction", path = "D/Dust
 fb486d5c-30a0-4a8a-8415-a8b4ace5a6f7 = { name = "RungeKutta", path = "R/RungeKutta" }
 fb487ce6-0906-4f0c-b439-418ac6d167e8 = { name = "Baobzi", path = "B/Baobzi" }
 fb4d412d-6eee-574d-9565-ede6634db7b0 = { name = "FixedPointDecimals", path = "F/FixedPointDecimals" }
+fb5169a5-ac7d-46ee-b29c-4250b9f3d1ce = { name = "MsixPack", path = "M/MsixPack" }
 fb531da0-582c-4a62-80cc-836e12ba9c31 = { name = "MixedModelsSmallSample", path = "M/MixedModelsSmallSample" }
 fb55a5e3-47f6-5155-863f-85a2a13cd9d0 = { name = "GANAK_jll", path = "jll/G/GANAK_jll" }
 fb57cd10-6c59-5765-8581-f5aeefd729c4 = { name = "LiquidDSP_jll", path = "jll/L/LiquidDSP_jll" }
