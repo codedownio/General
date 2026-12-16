@@ -4657,6 +4657,7 @@ some amount of consideration when choosing package names.
 4e7460e3-fd1b-4f88-90fa-49c1b80b3e77 = { name = "CudaRBMs", path = "C/CudaRBMs" }
 4e780e97-f5bf-4111-9dc4-b70aaf691b06 = { name = "SnpArrays", path = "S/SnpArrays" }
 4e7e49c6-d082-4112-9a58-49588f39a74b = { name = "ComposableRecurrences", path = "C/ComposableRecurrences" }
+4e819d31-d3ad-43d8-98b4-900494e68dee = { name = "ODSDecrypt", path = "O/ODSDecrypt" }
 4e842e0a-c737-477c-a320-5a4e4980a4a4 = { name = "ImageHashes", path = "I/ImageHashes" }
 4e86e20e-879b-40dc-9e12-cee74f4cd199 = { name = "IERSConventions", path = "I/IERSConventions" }
 4e8a8231-0ba9-591b-8620-81c6740d7791 = { name = "LearningStrategies", path = "L/LearningStrategies" }
@@ -5666,6 +5667,7 @@ some amount of consideration when choosing package names.
 5f98b655-cc9a-415a-b60e-744165666948 = { name = "OptimalControl", path = "O/OptimalControl" }
 5f9c4118-ff96-4443-8e36-82746d603364 = { name = "SigmoidNumbers", path = "S/SigmoidNumbers" }
 5fa394f2-99ce-4e3a-9704-be7b3526889d = { name = "StomataModels", path = "S/StomataModels" }
+5fa44731-dab6-49e3-b479-59b07070b19b = { name = "PersoODE", path = "P/PersoODE" }
 5fa4ca3b-1c55-51a6-87f0-d5811ecf545c = { name = "BulkSMS", path = "B/BulkSMS" }
 5fa5d4a9-0408-52e0-9638-7667eddd2fce = { name = "CUDNN_CUDA110_jll", path = "jll/C/CUDNN_CUDA110_jll" }
 5fa6b6e1-399e-47f9-ab13-289ea1759384 = { name = "ReusePkgTemplates", path = "R/ReusePkgTemplates" }
@@ -5720,6 +5722,7 @@ some amount of consideration when choosing package names.
 607ca3ad-272e-43c8-bcbe-fc71b56c935c = { name = "LowRankOpt", path = "L/LowRankOpt" }
 607db5a9-722a-4af8-9a06-1810c0fe385b = { name = "DifferentialEvolutionMCMC", path = "D/DifferentialEvolutionMCMC" }
 60874f82-5ada-4c70-bd1c-fa6be7711c8a = { name = "AbstractNeuralNetworks", path = "A/AbstractNeuralNetworks" }
+6088ff20-74c6-4044-b5d5-b0edd2c291ce = { name = "Constructions", path = "C/Constructions" }
 608a59af-f2a3-5ad4-90b4-758bdf3122a7 = { name = "ChaosTools", path = "C/ChaosTools" }
 608c6337-0d7d-447f-bb69-0f5674ee3959 = { name = "gRPCServer", path = "G/gRPCServer" }
 608d808f-ff79-47b0-a25d-21f2c9b42853 = { name = "GPUInspector", path = "G/GPUInspector" }
@@ -8847,6 +8850,7 @@ some amount of consideration when choosing package names.
 9563631e-acd4-5dd8-bebb-4cf36518960d = { name = "NarrativeTest", path = "N/NarrativeTest" }
 95686e15-3c94-4443-8f08-76d06d509f7b = { name = "KernelInterpolation", path = "K/KernelInterpolation" }
 95701278-4526-5785-aba3-513cca398f19 = { name = "ImplicitEquations", path = "I/ImplicitEquations" }
+957e2e37-9c70-4cd6-8671-fcf4a623c488 = { name = "TMPinv", path = "T/TMPinv" }
 95825f30-efdc-42b9-a966-c8a9be6f2254 = { name = "Surfacelets", path = "S/Surfacelets" }
 958354d5-50ac-4b0d-a93a-da730912cc6c = { name = "TIMES", path = "T/TIMES" }
 95861e33-42fb-4e14-ae5f-03a85d34826c = { name = "ContrastiveDivergenceRBM", path = "C/ContrastiveDivergenceRBM" }
@@ -9479,6 +9483,7 @@ a07f4532-e2c9-11e9-2ea2-6d98fe4a1f21 = { name = "PosDefManifoldML", path = "P/Po
 a082159f-dd50-4f6d-a3c5-00c38fd36577 = { name = "GenieDeployDocker", path = "G/GenieDeployDocker" }
 a0844989-3bd2-4988-8bea-c9407ab0941b = { name = "Gamma", path = "G/Gamma" }
 a0859a10-ccb4-11e8-145d-674b3750773a = { name = "RootsAndPoles", path = "R/RootsAndPoles" }
+a086dbb2-a5f5-4ce1-b5fe-00101a9d39d2 = { name = "LPPinv", path = "L/LPPinv" }
 a08977f5-a20d-4b99-b11f-f5ea535e0575 = { name = "QuadratureRules", path = "Q/QuadratureRules" }
 a090a8c4-0549-4ee2-a6c2-f599d7ae654c = { name = "SequentialZfpCompression", path = "S/SequentialZfpCompression" }
 a09551c4-f815-4143-809e-dd1986753ba7 = { name = "CompactBasisFunctions", path = "C/CompactBasisFunctions" }
@@ -10736,6 +10741,7 @@ b4f4f0b4-37e5-4265-8ded-9d4e2df27f01 = { name = "SymDoME", path = "S/SymDoME" }
 b4fcebef-c861-5a0f-a7e2-ba9dc32b180a = { name = "Lasso", path = "L/Lasso" }
 b500a246-f3b7-456f-b081-d82801ca9488 = { name = "OrionAuth", path = "O/OrionAuth" }
 b5087856-efa9-5a6d-8e6f-97303a7af894 = { name = "StrFormat", path = "S/StrFormat" }
+b50ce6ee-2c17-555c-9ea6-06531972c0a7 = { name = "libcrystfel_jll", path = "jll/L/libcrystfel_jll" }
 b50d4dc9-2544-401f-bae9-a24ba40d0c7a = { name = "QECCore", path = "Q/QECCore" }
 b5134ede-7642-4071-804d-4ebd12280027 = { name = "Magrathea", path = "M/Magrathea" }
 b5136c89-beeb-4521-9139-60d2cac8be56 = { name = "CompositeGrids", path = "C/CompositeGrids" }
@@ -10812,6 +10818,7 @@ b6400b83-267f-4b55-9fd8-bffc853bdfd8 = { name = "DocumenterCodeBlocks", path = "
 b641688d-d7bb-4a78-b638-4884ad9e5d4b = { name = "ChemMechSim", path = "C/ChemMechSim" }
 b643ced8-3934-11ea-3f5f-690af0bb8ffb = { name = "Peacock", path = "P/Peacock" }
 b650e0df-f744-4436-b963-b44034668c57 = { name = "FastTanhSinhQuadrature", path = "F/FastTanhSinhQuadrature" }
+b654d772-39b8-4824-a9e5-f8dff7cd422e = { name = "CliffordGeometry", path = "C/CliffordGeometry" }
 b65d079e-ed98-51d9-b0db-edee61a5c5f8 = { name = "ConstraintProgrammingExtensions", path = "C/ConstraintProgrammingExtensions" }
 b65eaea1-64bc-41c1-8769-7d54b65f7ee7 = { name = "RobustMFit", path = "R/RobustMFit" }
 b66076ac-575f-47ff-93e2-9c43ffc8d39e = { name = "SeparableOptimization", path = "S/SeparableOptimization" }
@@ -11827,6 +11834,7 @@ c742fd3c-88f6-4004-ba45-01ef0bf0104f = { name = "LittleManComputer", path = "L/L
 c7456e7d-545a-4b79-91ea-6e93d96dd4d4 = { name = "ReactiveDynamics", path = "R/ReactiveDynamics" }
 c7492dd8-6170-483b-af64-cefb6c377d9a = { name = "FractionalDiffEq", path = "F/FractionalDiffEq" }
 c74b26e8-f247-5d24-b013-c11a2bbd97c6 = { name = "ValkyrieRobot", path = "V/ValkyrieRobot" }
+c74c656e-68d2-4dc9-aa87-3a44e1ce6f05 = { name = "BayesianWorkflowCmdStanPlutoSupport", path = "B/BayesianWorkflowCmdStanPlutoSupport" }
 c74db56a-226d-5e98-8bb0-a6049094aeea = { name = "PolynomialBases", path = "P/PolynomialBases" }
 c751599d-da0a-543b-9d20-d0a503d91d24 = { name = "ToeplitzMatrices", path = "T/ToeplitzMatrices" }
 c7589248-7317-493e-9871-fc2fc0963dfd = { name = "KitAMR", path = "K/KitAMR" }
