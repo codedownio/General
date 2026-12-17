@@ -149,6 +149,7 @@ some amount of consideration when choosing package names.
 023d0394-cb16-4d2d-a5c7-724bed42bbb6 = { name = "DecoratedParticles", path = "D/DecoratedParticles" }
 024491cd-cc6b-443e-8034-08ea7eb7db2b = { name = "BetaML", path = "B/BetaML" }
 02462d8f-a5b3-44fd-8fd4-3169fe7a24c5 = { name = "JaCoP", path = "J/JaCoP" }
+0248810c-50f9-5344-a83d-bbd86dfddb9e = { name = "Vulkan_ValidationLayers_jll", path = "jll/V/Vulkan_ValidationLayers_jll" }
 024a6725-e534-4d5f-9c4f-99bb86a2a22e = { name = "BornSampling", path = "B/BornSampling" }
 0260e397-8112-41bf-b55a-6b4577718f00 = { name = "VLBIPlots", path = "V/VLBIPlots" }
 02651160-e6c3-11e9-0e2a-551f75d9519e = { name = "PyCallUtils", path = "P/PyCallUtils" }
@@ -207,6 +208,7 @@ some amount of consideration when choosing package names.
 03970b2e-30c4-11ea-3135-d1576263f10f = { name = "MLJTuning", path = "M/MLJTuning" }
 039b7295-e235-4523-a933-c224bd9a7e58 = { name = "DiscreteTransitionMessagePassingRules", path = "D/DiscreteTransitionMessagePassingRules" }
 03a91e81-4c3e-53e1-a0a4-9c0c8f19dd66 = { name = "SplitApplyCombine", path = "S/SplitApplyCombine" }
+03ae4799-4928-4d83-93ee-ea99542d38de = { name = "PanelMipolate", path = "P/PanelMipolate" }
 03b5a6d4-3f85-4eec-9d38-a1f1826bd98e = { name = "MPILargeCounts", path = "M/MPILargeCounts" }
 03ba8f0e-aaaa-4626-a19b-56297996781b = { name = "SemanticCaches", path = "S/SemanticCaches" }
 03bc5d91-8e1a-555a-857b-eaff090ecb7c = { name = "SchattenNorms", path = "S/SchattenNorms" }
@@ -7659,6 +7661,7 @@ some amount of consideration when choosing package names.
 8042aa49-e599-49ec-a8f7-b5b80cc82a88 = { name = "OperationsResearchModels", path = "O/OperationsResearchModels" }
 8047a082-0763-4c4f-a23b-a4a948721f1d = { name = "SparseBase", path = "S/SparseBase" }
 80492ae4-ba08-4770-a16e-2cec06b8739e = { name = "MedPipe3D", path = "M/MedPipe3D" }
+8049adb9-1768-5633-99c5-0bd7095698a6 = { name = "KosmicKrisp_jll", path = "jll/K/KosmicKrisp_jll" }
 804b410e-d900-4b2a-9ecd-f5a06d4c1fd4 = { name = "PALEOboxes", path = "P/PALEOboxes" }
 804cb1fc-5b08-4398-a671-a789bfe091b3 = { name = "TrixiShallowWater", path = "T/TrixiShallowWater" }
 804faec8-72f5-11ea-307d-47b816e9b733 = { name = "Skyler", path = "S/Skyler" }
@@ -11371,6 +11374,7 @@ bf4720bc-e11a-5d0c-854e-bdca1663c893 = { name = "AssetRegistry", path = "A/Asset
 bf482c3c-1fb1-5ac1-9020-eab415496de8 = { name = "RTCB_jll", path = "jll/R/RTCB_jll" }
 bf4a7d2c-6958-4c00-8946-baf74e22a0dc = { name = "VectorSphericalWaves", path = "V/VectorSphericalWaves" }
 bf4f0d90-9197-4e1e-85a0-d7f577e5c8e6 = { name = "OBISClient", path = "O/OBISClient" }
+bf4f485c-c13c-4555-af41-2b2313ea478c = { name = "Capibara", path = "C/Capibara" }
 bf5a6c5f-0285-47d6-bb57-79927775d05d = { name = "PowerModelsADA", path = "P/PowerModelsADA" }
 bf5e1513-8b89-42fc-a2bc-387c809df403 = { name = "GenGPT3", path = "G/GenGPT3" }
 bf64f69c-3949-4e90-aa8d-30c3e4cdf50d = { name = "ActorInterfacesTests", path = "A/ActorInterfacesTests" }
@@ -13000,6 +13004,7 @@ db1222e2-bf1a-580a-8e2a-80000e4658c5 = { name = "robin_hood_hashing_jll", path =
 db12335b-fddc-5e1b-b0ee-42071d21ae50 = { name = "StringBuilders", path = "S/StringBuilders" }
 db1dffaa-5ed3-4583-9a66-b5881c82ef11 = { name = "CTBenchmarks", path = "C/CTBenchmarks" }
 db1e321a-d383-57b4-a664-0144fd54e973 = { name = "Callbacks", path = "C/Callbacks" }
+db21850c-3912-49b5-b1da-d25e1b8ca438 = { name = "Shaders", path = "S/Shaders" }
 db222a54-9a4e-11e9-2a63-0f03ae0fd449 = { name = "DynamicGridsGtk", path = "D/DynamicGridsGtk" }
 db241ea8-0e6b-4abc-8f2d-1adff2294fd9 = { name = "StochasticDiffEqROCK", path = "S/StochasticDiffEqROCK" }
 db2670d1-d57e-49e7-a9fb-f22487c808fe = { name = "EnhancedCSV", path = "E/EnhancedCSV" }
@@ -13805,6 +13810,7 @@ e853f5be-6863-11e9-128d-476edb89bfb5 = { name = "Onda", path = "O/Onda" }
 e8545f4d-a905-48ac-a8c4-ca114b98986d = { name = "GNNLux", path = "G/GNNLux" }
 e85744ed-4169-5045-9cd9-67bbfebc0d5b = { name = "GNUTime_jll", path = "jll/G/GNUTime_jll" }
 e85b2321-5bf6-5335-9209-779fed322386 = { name = "cargo_license_jll", path = "jll/C/cargo_license_jll" }
+e85e9086-995e-43cb-b1fa-761c47980264 = { name = "Sparrow", path = "S/Sparrow" }
 e861f8d1-3c50-4b1d-87ff-21c486aaf2d0 = { name = "OnlineMetrics", path = "O/OnlineMetrics" }
 e86bdf43-55f7-5ea2-9fd0-e7daa2c0f2b4 = { name = "rr_jll", path = "jll/R/rr_jll" }
 e86c9b32-1129-44ac-8ea0-90d5bb39ded9 = { name = "ObjectiveC", path = "O/ObjectiveC" }
@@ -14852,6 +14858,7 @@ fbd8da12-e93d-5a64-9231-612a0707ab99 = { name = "StanOptimize", path = "S/StanOp
 fbd9d27c-2d1c-5c1c-99f2-7497d746985d = { name = "OptionalData", path = "O/OptionalData" }
 fbe68eb6-6641-54c6-99e3-f7c7c4d73a57 = { name = "SoXResampler_jll", path = "jll/S/SoXResampler_jll" }
 fbe69cd6-f244-4ce4-a90b-8979d86c9ea4 = { name = "SimplexCellLists", path = "S/SimplexCellLists" }
+fbe6f587-ac91-46e8-8a80-61d2bdb2054d = { name = "PanelImport", path = "P/PanelImport" }
 fbe9abb3-538b-5e4e-ba9e-bc94f4f92ebc = { name = "AWS", path = "A/AWS" }
 fbed17e4-9066-41ea-b2d4-aff0c0fb68d6 = { name = "LabelImg", path = "L/LabelImg" }
 fbfc5fa0-0005-11ec-19bb-b3a492551a0b = { name = "FaultDetectionTools", path = "F/FaultDetectionTools" }
