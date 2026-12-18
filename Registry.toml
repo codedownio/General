@@ -3667,6 +3667,7 @@ some amount of consideration when choosing package names.
 3d549a52-7b57-4935-b05e-d5b0ee0c7825 = { name = "ILMPostProcessing", path = "I/ILMPostProcessing" }
 3d56f106-398e-55cb-9b6b-0dced46c254c = { name = "CLFFT_jll", path = "jll/C/CLFFT_jll" }
 3d58aee0-59b1-4d68-b4d3-acbeec332be7 = { name = "CopEnt", path = "C/CopEnt" }
+3d5a432c-cef1-4174-bdfb-05b672dd7702 = { name = "StatisticalRethinkingDHMCPlutoSupport", path = "S/StatisticalRethinkingDHMCPlutoSupport" }
 3d5d7239-16b4-4651-96ed-9e800c796499 = { name = "VMLinuxBindings", path = "V/VMLinuxBindings" }
 3d5d7496-9328-4173-860c-6da38a33fff6 = { name = "LuxTriangleAttention", path = "L/LuxTriangleAttention" }
 3d5dd08c-fd9d-11e8-17fa-ed2836048c2f = { name = "VectorizationBase", path = "V/VectorizationBase" }
@@ -4983,6 +4984,7 @@ some amount of consideration when choosing package names.
 5411918f-e61c-4722-a33e-8517a813f4bd = { name = "QuantumNLDiffEq", path = "Q/QuantumNLDiffEq" }
 54119dfa-1dab-4055-a167-80440f4f7a91 = { name = "MLJXGBoostInterface", path = "M/MLJXGBoostInterface" }
 54198458-1476-45ac-9e44-88a4201bfea6 = { name = "TernaryDiagrams", path = "T/TernaryDiagrams" }
+541c7e37-2d98-499f-ad33-62b08dfd61d6 = { name = "StatisticalRethinkingTuringPlutoSupport", path = "S/StatisticalRethinkingTuringPlutoSupport" }
 5424a776-8be3-5c5b-a13f-3551f69ba0e6 = { name = "Mamba", path = "M/Mamba" }
 5427e241-e665-444a-8288-8739a7fd2cc0 = { name = "StateSpacePartitions", path = "S/StateSpacePartitions" }
 542e4350-023d-42c7-b19f-8cb561780c9e = { name = "Powerful", path = "P/Powerful" }
@@ -5303,6 +5305,7 @@ some amount of consideration when choosing package names.
 5999b5f3-4ffc-4695-817d-461c6e99e3c0 = { name = "Ristretto", path = "R/Ristretto" }
 599c1a8e-b958-11e9-0d14-b1e6b2ecea07 = { name = "LinearMapsAA", path = "L/LinearMapsAA" }
 599de4a1-440e-403d-8b33-ce14758023a2 = { name = "AISCSteel", path = "A/AISCSteel" }
+59a3a2e7-e11b-45da-ac94-731366fd01a6 = { name = "SketchingOperators", path = "S/SketchingOperators" }
 59abdad9-3cfc-5436-8271-411e8cad6b82 = { name = "pocl_next_jll", path = "jll/P/pocl_next_jll" }
 59abdd74-cdb7-53ea-acab-ed1c8628de13 = { name = "arm_binutils_jll", path = "jll/A/arm_binutils_jll" }
 59bbcd92-9ea0-11ea-1f68-61ee4b7b554c = { name = "Fakerjl", path = "F/Fakerjl" }
@@ -8428,6 +8431,7 @@ some amount of consideration when choosing package names.
 8da1a5bb-246c-59c5-9ba1-a6804f8e92f0 = { name = "libiio_jll", path = "jll/L/libiio_jll" }
 8da8d8e8-4d76-4e80-818b-a3b53cc9b4a2 = { name = "LuxZarr", path = "L/LuxZarr" }
 8daffda2-858b-4296-b9dd-359a97e818af = { name = "Chebyshaw", path = "C/Chebyshaw" }
+8db25a3d-c78a-4241-96de-27bf6ffcdc30 = { name = "PlutoAIFeedback", path = "P/PlutoAIFeedback" }
 8db3d324-1814-4568-a261-40c86c609699 = { name = "AUCell", path = "A/AUCell" }
 8dcaa25b-be43-4b0a-960a-aaf476051ed8 = { name = "LinearTrees", path = "L/LinearTrees" }
 8dcf7b82-35f3-4204-ad2f-e05d602ed089 = { name = "XSteamUnits", path = "X/XSteamUnits" }
@@ -10855,6 +10859,7 @@ b6d65c3a-4a4e-11e9-25d0-d309dc85ddeb = { name = "GEMPIC", path = "G/GEMPIC" }
 b6f02f42-5e06-57a7-8984-092e481b1935 = { name = "AM_jll", path = "jll/A/AM_jll" }
 b6f176f1-7aea-5357-ad67-1d3e565ea1c6 = { name = "Xorg_libXtst_jll", path = "jll/X/Xorg_libXtst_jll" }
 b6fd3212-6f87-5999-b9ea-021e9cd21b17 = { name = "Trilinos_jll", path = "jll/T/Trilinos_jll" }
+b6fe3830-ca0f-4842-8acd-5020f4557b26 = { name = "SparlectraAdapters", path = "S/SparlectraAdapters" }
 b6fe5377-9711-4fad-95b0-be4eed71ecbb = { name = "SymbolicPlanners", path = "S/SymbolicPlanners" }
 b7050fa9-e91f-4b37-bcee-a89a063da141 = { name = "NonlinearProblemLibrary", path = "N/NonlinearProblemLibrary" }
 b70543e2-c0d9-56b8-a290-0d4d6d4de211 = { name = "ApproxFunOrthogonalPolynomials", path = "A/ApproxFunOrthogonalPolynomials" }
@@ -11729,6 +11734,7 @@ c52e38e0-a033-47df-8a03-a6c4ac881830 = { name = "HyperFEMKernels", path = "H/Hyp
 c52e3926-4ff0-5f6e-af25-54175e0327b1 = { name = "Atom", path = "A/Atom" }
 c53206cc-00f7-50bf-ad1e-3ae1f6e49bc3 = { name = "argp_standalone_jll", path = "jll/A/argp_standalone_jll" }
 c5384bee-8a12-426e-bc63-175ec2f1897e = { name = "SASLMR", path = "S/SASLMR" }
+c538c600-5bb5-530a-ba4d-db3ca88f497d = { name = "libmathdx_jll", path = "jll/L/libmathdx_jll" }
 c53c40cc-bd84-11e9-2cf4-a9fde2b9386e = { name = "Rimu", path = "R/Rimu" }
 c5400fa0-8d08-52c2-913f-1e3f656c1ce9 = { name = "wannier90_jll", path = "jll/W/wannier90_jll" }
 c5432543-76ad-5c9d-82bf-db097047a5e2 = { name = "pandoc_jll", path = "jll/P/pandoc_jll" }
