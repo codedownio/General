@@ -3,8 +3,6 @@ ColorSchemes = "3"
 Crayons = "4"
 DataFrames = "1"
 Dates = "1"
-Missings = "1"
-Random = "1"
 
 ["0 - 0.7"]
 PrettyTables = "2"
@@ -14,12 +12,18 @@ Interpolations = "0.15-0.16"
 StatsBase = "0.33-0.34"
 julia = "1.6.0-1"
 
+["0 - 0.8"]
+Missings = "1"
+Random = "1"
+
 ["0.7.6 - 0"]
-Interpolations = "0.15 - 0.16"
 StatsBase = "0.33 - 0.34"
 
 ["0.7.6 - 0.7"]
 julia = "1.6.0 - 1"
+
+["0.7.6 - 0.9.0"]
+Interpolations = "0.15 - 0.16"
 
 ["0.8 - 0"]
 PrettyTables = "3"
