@@ -1052,6 +1052,7 @@ some amount of consideration when choosing package names.
 11879493-52b3-4e20-990d-281c54a395a1 = { name = "Tesseract", path = "T/Tesseract" }
 118a867e-9825-46ae-bed0-f8987ebdd75d = { name = "PrismAId", path = "P/PrismAId" }
 118f53b2-f4ec-480a-a460-1a04f660b17d = { name = "AcceleratorLattice", path = "A/AcceleratorLattice" }
+11926135-2b08-40a1-867f-d470cb8f2c91 = { name = "JinjaTemplates", path = "J/JinjaTemplates" }
 1194c000-87c4-4102-b4a0-a6217ec4849e = { name = "PetscCall", path = "P/PetscCall" }
 119b26b8-39d9-4e2d-8f08-406d7b73be9f = { name = "SimulatedAnnealing", path = "S/SimulatedAnnealing" }
 11a47235-7b84-4c7c-b885-fc3e2a9cf955 = { name = "SignalDecomposition", path = "S/SignalDecomposition" }
@@ -1713,6 +1714,7 @@ some amount of consideration when choosing package names.
 1c5ec455-f405-45c6-8f0c-36dd8a824b67 = { name = "RegularlySampledFormat", path = "R/RegularlySampledFormat" }
 1c621080-faea-4a02-84b6-bbd5e436b8fe = { name = "TestItems", path = "T/TestItems" }
 1c659ad8-f6e2-554d-814b-22ddd907b91c = { name = "GAP_pkg_simpcomp_jll", path = "jll/G/GAP_pkg_simpcomp_jll" }
+1c6edf61-da3a-4136-b24a-0cb478996395 = { name = "Almanac", path = "A/Almanac" }
 1c724243-ef5b-51ab-93f4-b0a88ac62a95 = { name = "AWSS3", path = "A/AWSS3" }
 1c7daff2-9b32-4762-838b-ee2b1e32ee26 = { name = "DynamicBoundspODEsDiscrete", path = "D/DynamicBoundspODEsDiscrete" }
 1c8270ee-6884-45cc-9545-60fa71ec23e4 = { name = "AirspeedVelocity", path = "A/AirspeedVelocity" }
@@ -3767,6 +3769,7 @@ some amount of consideration when choosing package names.
 3f19e933-33d8-53b3-aaab-bd5110c3b7a0 = { name = "p7zip_jll", path = "jll/P/p7zip_jll" }
 3f1a3b67-9ed5-4096-bdaa-9e31f28ad61f = { name = "UnixCompress", path = "U/UnixCompress" }
 3f1b4eae-c8d4-40fb-a061-a38fdedae056 = { name = "ComplexBigMatrices", path = "C/ComplexBigMatrices" }
+3f1c9d2e-7b4a-4c8e-9a51-6d2e8f0b4c17 = { name = "PanelAuto", path = "P/PanelAuto" }
 3f2553a9-4106-52be-b7dd-865123654657 = { name = "SCS_MKL_jll", path = "jll/S/SCS_MKL_jll" }
 3f2c3872-777a-411d-b946-15b25a70da51 = { name = "HTMLForge", path = "H/HTMLForge" }
 3f2ee0b8-2aac-4501-a955-6c9296aa3f9e = { name = "RandomizedNMF", path = "R/RandomizedNMF" }
@@ -5398,6 +5401,7 @@ some amount of consideration when choosing package names.
 5b10a24f-5c48-4ecd-8f3d-34970e95074b = { name = "MLThermoProperties", path = "M/MLThermoProperties" }
 5b169025-4f0f-56c1-ad31-633326e7abb3 = { name = "WFA2_jll", path = "jll/W/WFA2_jll" }
 5b179a51-5399-4802-8f6e-f7014fc12e6f = { name = "DMRJtensor", path = "D/DMRJtensor" }
+5b1f0c3e-8d2a-4c6e-9f47-2a61d3e8b9c4 = { name = "GKZSeries", path = "G/GKZSeries" }
 5b289081-bab5-45e8-97fc-86872f1653a0 = { name = "Newtrinos", path = "N/Newtrinos" }
 5b2e8964-9f3b-11e8-3f79-610468876dfe = { name = "Gloria", path = "G/Gloria" }
 5b33eab2-c0f1-4480-b2c3-94bc1e80bda1 = { name = "OrdinaryDiffEqPRK", path = "O/OrdinaryDiffEqPRK" }
@@ -6254,6 +6258,7 @@ some amount of consideration when choosing package names.
 69c88b9d-9dd6-4dd3-8f65-085fa43a946d = { name = "ConsensusBasedXPlots", path = "C/ConsensusBasedXPlots" }
 69cbc4a0-077e-48a7-9b45-fa8b7014b5ca = { name = "PhysiologyAnalysis", path = "P/PhysiologyAnalysis" }
 69cbffe8-09de-43b1-81db-93034495284f = { name = "InvariantsCore", path = "I/InvariantsCore" }
+69cc3d5a-d94f-4176-a504-836cb46419f8 = { name = "Stash", path = "S/Stash" }
 69ce31c6-c38d-56c2-aa87-409d3de9f997 = { name = "UpROOT", path = "U/UpROOT" }
 69cf8a62-f9ae-5d65-8d00-30585a4771ef = { name = "STL_jll", path = "jll/S/STL_jll" }
 69d15733-bbfe-49f8-b5d2-44af9c5bf4fb = { name = "BayesianBlocks", path = "B/BayesianBlocks" }
@@ -8290,6 +8295,7 @@ some amount of consideration when choosing package names.
 8afdd2fb-6e73-43df-8b62-b1650cd9c8cf = { name = "TMLE", path = "T/TMLE" }
 8b046642-f1f6-4319-8d3c-209ddc03c586 = { name = "LLVMLoopInfo", path = "L/LLVMLoopInfo" }
 8b0c908c-0e18-4590-8d3d-9c2483fd76bf = { name = "Gogeta", path = "G/Gogeta" }
+8b0fe3f2-aa10-4cb4-b291-d933fee2e144 = { name = "BayesFactors", path = "B/BayesFactors" }
 8b110c62-ada2-4dd7-b53a-29f29fe8f7f4 = { name = "UpdatableQRFactorizations", path = "U/UpdatableQRFactorizations" }
 8b137802-21d4-43b8-8610-b92ef2bbc330 = { name = "LambdaMaker", path = "L/LambdaMaker" }
 8b14b3b2-39c5-4be4-bdc0-0b322e577224 = { name = "AcceleratorSimUtils", path = "A/AcceleratorSimUtils" }
@@ -9496,6 +9502,7 @@ a0844989-3bd2-4988-8bea-c9407ab0941b = { name = "Gamma", path = "G/Gamma" }
 a0859a10-ccb4-11e8-145d-674b3750773a = { name = "RootsAndPoles", path = "R/RootsAndPoles" }
 a086dbb2-a5f5-4ce1-b5fe-00101a9d39d2 = { name = "LPPinv", path = "L/LPPinv" }
 a08977f5-a20d-4b99-b11f-f5ea535e0575 = { name = "QuadratureRules", path = "Q/QuadratureRules" }
+a08fe05d-d568-4674-a0ae-365d40055f13 = { name = "FrontPane", path = "F/FrontPane" }
 a090a8c4-0549-4ee2-a6c2-f599d7ae654c = { name = "SequentialZfpCompression", path = "S/SequentialZfpCompression" }
 a09551c4-f815-4143-809e-dd1986753ba7 = { name = "CompactBasisFunctions", path = "C/CompactBasisFunctions" }
 a09fc81d-aa75-5fe9-8630-4744c3626534 = { name = "ImageCore", path = "I/ImageCore" }
@@ -10794,6 +10801,7 @@ b58f0687-8695-4e57-9eeb-fda788602521 = { name = "LatticeSpaceGroups", path = "L/
 b59a298d-d283-4a37-9369-85a9f9a111a5 = { name = "FiniteHorizonGramians", path = "F/FiniteHorizonGramians" }
 b59b0a0d-53c2-4291-959f-8e09d58f6318 = { name = "Fleetdm", path = "F/Fleetdm" }
 b59baba2-a6e1-4dc4-834b-5ad32cf651f6 = { name = "ALaguerre", path = "A/ALaguerre" }
+b5a14dcd-ae21-4d49-afe3-3e3884d7a4da = { name = "PlutoDashboards", path = "P/PlutoDashboards" }
 b5a273c3-7e6c-41f6-98bd-8d7f1525a36a = { name = "DataGraphs", path = "D/DataGraphs" }
 b5a61f88-a05b-4725-9526-4eca17cec623 = { name = "Deneb", path = "D/Deneb" }
 b5a8929a-7a15-4aed-937e-21e1a404cbc5 = { name = "RiskMeasures", path = "R/RiskMeasures" }
@@ -11040,6 +11048,7 @@ b9ff107b-b78e-5f57-8772-57a339630ba9 = { name = "Spot_julia_jll", path = "jll/S/
 ba0b0d4f-ebba-5204-a429-3ac8c609bfb7 = { name = "Krylov", path = "K/Krylov" }
 ba14ac17-bfc9-4710-a76f-b32930ef2339 = { name = "SatelliteToolboxSgp4", path = "S/SatelliteToolboxSgp4" }
 ba154793-3a7d-51ee-8800-e295b0cf7374 = { name = "GAP_pkg_juliainterface_jll", path = "jll/G/GAP_pkg_juliainterface_jll" }
+ba17a729-551e-4f5c-92d7-72b1e0021c62 = { name = "FilePatterns", path = "F/FilePatterns" }
 ba1c0fb4-2954-4367-b0f7-9594136526c1 = { name = "Xayaam", path = "X/Xayaam" }
 ba1ee33b-8807-41fd-9812-6d5f2ce04139 = { name = "CUDASIMDTypes", path = "C/CUDASIMDTypes" }
 ba274cc4-b956-5b22-9ddf-0d83a922508d = { name = "whisper_cpp_jll", path = "jll/W/whisper_cpp_jll" }
@@ -11830,6 +11839,7 @@ c6bc53e4-e6d8-51d9-af6d-d7969aa08f60 = { name = "Ccache_jll", path = "jll/C/Ccac
 c6c0cc47-23fd-51ca-b60c-6f984e788db9 = { name = "VkFFT_CUDA_jll", path = "jll/V/VkFFT_CUDA_jll" }
 c6cc54cb-18ea-51ac-8d9f-94000e9a007b = { name = "Verilator_jll", path = "jll/V/Verilator_jll" }
 c6d5ccb6-415a-469b-bc0e-e5c43fa6df39 = { name = "ChemBERTa", path = "C/ChemBERTa" }
+c6d6b537-03fe-48ad-a0a6-78d7d5c1ec97 = { name = "EventLoom", path = "E/EventLoom" }
 c6de9c8f-144b-4cb3-b8c3-52bb520a6130 = { name = "The2DShapeStructureDataset", path = "T/The2DShapeStructureDataset" }
 c6e1034d-1844-4b96-abf2-c5824a5aa8c3 = { name = "Foresight", path = "F/Foresight" }
 c6e34158-aa22-49e4-bb12-15cbcb518ce6 = { name = "FusionSyntheticDiagnostics", path = "F/FusionSyntheticDiagnostics" }
@@ -12858,6 +12868,7 @@ d8418881-c3e1-53bb-8760-2df7ec849ed5 = { name = "Intervals", path = "I/Intervals
 d842c3ba-07a1-494f-bbec-f5741b0a3e98 = { name = "CommonRLInterface", path = "C/CommonRLInterface" }
 d846c407-34c1-46cb-aa27-d51818cc05e2 = { name = "CryptoPRG", path = "C/CryptoPRG" }
 d848d694-35fd-11e9-1c91-9995598ac29e = { name = "OceanTurb", path = "O/OceanTurb" }
+d84b9e2c-51f3-4a7d-9b8e-3c12f604e8a1 = { name = "BorisPushersCore", path = "B/BorisPushersCore" }
 d84f081e-b698-44a3-a477-911041168508 = { name = "TTVFaster", path = "T/TTVFaster" }
 d84fb938-a666-558e-89d9-d531edc6724f = { name = "DECAES", path = "D/DECAES" }
 d850fbd6-035d-5a70-a269-1ca2e636ac6c = { name = "JWTs", path = "J/JWTs" }
