@@ -617,6 +617,7 @@ some amount of consideration when choosing package names.
 0a4f8689-d25c-4efe-a92b-7142dfc1aa53 = { name = "MathTeXEngine", path = "M/MathTeXEngine" }
 0a514795-09f3-496d-8182-132a7b665d35 = { name = "SparseMatrixColorings", path = "S/SparseMatrixColorings" }
 0a534ecb-6644-4a7e-8523-fc75d3442ec4 = { name = "FindComplexZeros", path = "F/FindComplexZeros" }
+0a55c760-1160-4ed6-b9f1-b545e474d1f0 = { name = "SourceEstimation", path = "S/SourceEstimation" }
 0a56ae03-39c2-5dea-b057-4d914594188b = { name = "mdoodz_jll", path = "jll/M/mdoodz_jll" }
 0a592095-bd93-57bb-89c0-a7c16a918b1d = { name = "ranger_jll", path = "jll/R/ranger_jll" }
 0a594e34-94bc-4f62-947f-4b31ef19552b = { name = "MonteCarloMeasurementUncertainty", path = "M/MonteCarloMeasurementUncertainty" }
@@ -2191,6 +2192,7 @@ some amount of consideration when choosing package names.
 25055022-b8af-4985-a550-c8f3f9f56f04 = { name = "DrugInteractions", path = "D/DrugInteractions" }
 2511d5ad-8379-46e2-bc02-295049ea6dac = { name = "MLX", path = "M/MLX" }
 251d5f9e-10c1-4699-ba24-e0ad168fa3e4 = { name = "EvalMetrics", path = "E/EvalMetrics" }
+251e2843-9113-4209-8501-aa56dd512565 = { name = "SparlectraWorkshops", path = "S/SparlectraWorkshops" }
 251e6cbc-5fb1-4602-bd1f-2bec286d6307 = { name = "MultiAffine", path = "M/MultiAffine" }
 251e6cd3-3112-48a5-99dd-66efcfd18334 = { name = "CriticalTransitions", path = "C/CriticalTransitions" }
 251f48c7-f5a4-5bc8-b6b6-ff4797c45649 = { name = "SMCExamples", path = "S/SMCExamples" }
@@ -2723,6 +2725,7 @@ some amount of consideration when choosing package names.
 2e2ca445-9e14-5b13-8677-4410f177f82b = { name = "BARON", path = "B/BARON" }
 2e361c58-64d7-11e9-3ab3-89c4c0b8f7db = { name = "ImageNoise", path = "I/ImageNoise" }
 2e38f7da-5467-4768-b2f8-11afcbc6cdb1 = { name = "SpeedDate", path = "S/SpeedDate" }
+2e39659a-4f4c-4326-b34e-e3df865cea74 = { name = "SparlectraApp", path = "S/SparlectraApp" }
 2e3b8ffb-b112-4a86-975c-b56a8cdf8971 = { name = "MonkeyLang", path = "M/MonkeyLang" }
 2e3c4037-312d-4650-b9c0-fcd0fc09aae4 = { name = "SimString", path = "S/SimString" }
 2e475f56-4567-5c41-94ff-3f69a29378f9 = { name = "LabelNumerals", path = "L/LabelNumerals" }
@@ -3146,6 +3149,7 @@ some amount of consideration when choosing package names.
 34f89e08-e1d5-43b4-8944-0b49ac560553 = { name = "LuxDeviceUtils", path = "L/LuxDeviceUtils" }
 34fa33c8-33e3-4e77-bac8-de592315aba2 = { name = "PlanningDomains", path = "P/PlanningDomains" }
 35055d32-6816-4a65-8aeb-d6e3aca393e8 = { name = "KirUtil", path = "K/KirUtil" }
+350637da-6de5-484a-83f1-fb8896cd88f0 = { name = "GroundHeatExchangerTRCM", path = "G/GroundHeatExchangerTRCM" }
 3506c8fb-fa20-493b-899a-e67d94b3cb46 = { name = "IntervalCensoredMultistate", path = "I/IntervalCensoredMultistate" }
 350be39a-c33b-48c1-bb73-6df1d36ce439 = { name = "Crumble", path = "C/Crumble" }
 3511961b-b631-4bc5-89a9-84fcc786d61e = { name = "SciexWiff", path = "S/SciexWiff" }
@@ -6578,6 +6582,7 @@ some amount of consideration when choosing package names.
 6ea382ba-d04a-44a2-b811-544bd2aee867 = { name = "MRIGradients", path = "M/MRIGradients" }
 6ea38b10-3220-4105-9032-02c82e619cdd = { name = "Anatta", path = "A/Anatta" }
 6ea5c882-2ec3-5826-84d1-aff636352c13 = { name = "OpenPolicyAgent_jll", path = "jll/O/OpenPolicyAgent_jll" }
+6eab8174-1bfa-5242-8c86-19f223f192bc = { name = "plotato_ffi_jll", path = "jll/P/plotato_ffi_jll" }
 6eacf6c3-8458-43b9-ae03-caf5306d3d53 = { name = "CLIMAParameters", path = "C/CLIMAParameters" }
 6eb38059-8c05-41f7-8871-5e7e2697ace6 = { name = "PlutoPDF", path = "P/PlutoPDF" }
 6eb593e7-dfb4-4e48-b98e-d7222cdf0053 = { name = "AutoGP", path = "A/AutoGP" }
@@ -11646,6 +11651,7 @@ c380f8b6-65b3-4789-a31b-7d6b5dc6d4c5 = { name = "CyclotomicNumbers", path = "C/C
 c384ba91-639a-44ca-823a-e1d3691ab84a = { name = "RecursiveArrayToolsRaggedArrays", path = "R/RecursiveArrayToolsRaggedArrays" }
 c387492b-ffec-4e51-9a46-bd230226031c = { name = "BeamletOptics", path = "B/BeamletOptics" }
 c389a1a6-a4ad-11e9-3760-17d115de83c0 = { name = "DotTestSets", path = "D/DotTestSets" }
+c3a1c95f-8891-4b4c-952a-6b9f6c1ef1d5 = { name = "SynthPred", path = "S/SynthPred" }
 c3a3e59a-dbc1-4859-929f-11754879f5bd = { name = "OliveProfiler", path = "O/OliveProfiler" }
 c3a54625-cd67-489e-a8e7-0a5a0ff4e31b = { name = "JET", path = "J/JET" }
 c3abd6fe-9069-5508-9372-c239bf6209ff = { name = "OCaml_jll", path = "jll/O/OCaml_jll" }
@@ -13190,6 +13196,7 @@ dde1bd1d-599b-48f2-9a33-c620c8659a43 = { name = "AdvErl", path = "A/AdvErl" }
 dde4c033-4e86-420c-a63e-0dd931031962 = { name = "Metal", path = "M/Metal" }
 dde75ccc-4946-507f-85f2-ccadd28c929c = { name = "Destruct", path = "D/Destruct" }
 dde8697e-0d61-460d-88dd-856f66710dd1 = { name = "MakiePublication", path = "M/MakiePublication" }
+ddf0ea89-5f9b-4f03-859f-89f449074023 = { name = "CorrelatedCoordination", path = "C/CorrelatedCoordination" }
 ddf1bf59-526a-4a23-8a87-8f8ce489e0c9 = { name = "SPCSpectra", path = "S/SPCSpectra" }
 ddf597a6-d67e-5340-b84c-e37d84115374 = { name = "PolyJuMP", path = "P/PolyJuMP" }
 ddf941ca-5d6a-11e9-36cc-a3fed13dd2fc = { name = "ROCArrays", path = "R/ROCArrays" }
