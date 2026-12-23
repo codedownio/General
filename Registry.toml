@@ -123,6 +123,7 @@ some amount of consideration when choosing package names.
 01bcebdf-4d21-426d-b5c4-6132c1619978 = { name = "Nonconvex", path = "N/Nonconvex" }
 01be3c3f-7f86-47d7-9d35-d52d1be8d668 = { name = "MassBalanceMachine", path = "M/MassBalanceMachine" }
 01c9c671-d471-43d2-8b89-3af15e6b824d = { name = "AnalysisOfVariance", path = "A/AnalysisOfVariance" }
+01cf8c0f-fe7a-47f1-9dc7-7ade75160c62 = { name = "Teocalli", path = "T/Teocalli" }
 01d81517-befc-4cb6-b9ec-a95719d0359c = { name = "RecipesPipeline", path = "R/RecipesPipeline" }
 01da207a-183e-480e-93ab-a94ea6491b8c = { name = "SpectralResampling", path = "S/SpectralResampling" }
 01db5350-6ea1-5d9a-9a47-8a31a394cb9c = { name = "AWSCRT_jll", path = "jll/A/AWSCRT_jll" }
@@ -2988,6 +2989,7 @@ some amount of consideration when choosing package names.
 323748d4-b4be-59be-a22c-1904c60787cb = { name = "SDL2_gfx_jll", path = "jll/S/SDL2_gfx_jll" }
 323cb8eb-fbf6-51c0-afd0-f8fba70507b2 = { name = "GeoStatsBase", path = "G/GeoStatsBase" }
 323ce080-7fb5-11ea-274f-1d7ddb39cbfa = { name = "MultiStochGrad", path = "M/MultiStochGrad" }
+324073ee-18b3-5bb5-9814-eb63cac12ff7 = { name = "Almagest", path = "A/Almagest" }
 32427880-5a10-5048-bea3-44a26af5d02d = { name = "SCALE_MAMBA_jll", path = "jll/S/SCALE_MAMBA_jll" }
 32433216-4d85-4b2d-94ed-a614743ba12b = { name = "PartiallyObservedMarkovProcesses", path = "P/PartiallyObservedMarkovProcesses" }
 3243442e-2902-4c7e-82a1-29f21b6ac816 = { name = "ParametricLieAlgebras", path = "P/ParametricLieAlgebras" }
@@ -4532,6 +4534,7 @@ some amount of consideration when choosing package names.
 4bfef8eb-d10e-4c1e-a6a0-b774b262ad28 = { name = "EmailScraper", path = "E/EmailScraper" }
 4bff0fe4-4ead-499c-9e50-e12c47db005b = { name = "OktaJWTVerifier", path = "O/OktaJWTVerifier" }
 4c0109c6-14e9-4c88-93f0-2b974d3468f4 = { name = "QuartoNotebookRunner", path = "Q/QuartoNotebookRunner" }
+4c021be5-6c30-41af-a340-1fdc10122c25 = { name = "BilinearSchemes", path = "B/BilinearSchemes" }
 4c0387fe-3044-4118-bcfd-2d5824909cc7 = { name = "FunctionBarrier", path = "F/FunctionBarrier" }
 4c072129-1ba8-5d2f-8069-715d74d8ac68 = { name = "tree_sitter_java_jll", path = "jll/T/tree_sitter_java_jll" }
 4c0bbee4-addc-4d73-81a0-b6caacae83c8 = { name = "ChunkCodecLibZlib", path = "C/ChunkCodecLibZlib" }
@@ -7666,6 +7669,7 @@ some amount of consideration when choosing package names.
 7ffdda62-db04-4838-9798-febd00f3125c = { name = "TypeDBClient", path = "T/TypeDBClient" }
 8016d1d1-7a3b-4ad2-b79e-5984174ed314 = { name = "LowRankArithmetic", path = "L/LowRankArithmetic" }
 801b548d-990e-47f8-8ae3-484f64b6e2ab = { name = "TurbulenceFlux", path = "T/TurbulenceFlux" }
+8020c2ec-8931-47b1-870e-dab20b57e67e = { name = "GarsideHomology", path = "G/GarsideHomology" }
 8026ff91-9e86-4f19-bd27-c139e9e8bf7a = { name = "CIFTI", path = "C/CIFTI" }
 8028f36a-2b64-49e9-aa04-2d0933fd2ed9 = { name = "LegatePreferences", path = "L/LegatePreferences" }
 8029ca6b-11ad-4a59-88a2-2e6eee4ef8a2 = { name = "BlockHaloArrays", path = "B/BlockHaloArrays" }
@@ -8723,6 +8727,7 @@ some amount of consideration when choosing package names.
 929051ad-fb88-5b66-b23d-0e6143a08ed8 = { name = "RocksDB_jll", path = "jll/R/RocksDB_jll" }
 92933f4c-e287-5a05-a399-4b506db050ca = { name = "ProgressMeter", path = "P/ProgressMeter" }
 9297859c-0cb3-4368-9f60-4c60e5718164 = { name = "StructPack", path = "S/StructPack" }
+92982d01-8ba0-425d-b4b6-acb09b2ca0b0 = { name = "DocumenterSnippets", path = "D/DocumenterSnippets" }
 92992a2b-8ce5-4a9c-bb9d-58be9a7dc841 = { name = "Umlaut", path = "U/Umlaut" }
 929cbde3-209d-540e-8aea-75f648917ca0 = { name = "LLVM", path = "L/LLVM" }
 92a2e151-26df-43ce-a7a1-a77031d33d1f = { name = "LSPPlugins", path = "L/LSPPlugins" }
@@ -10784,6 +10789,7 @@ b52af375-caae-415f-bfb3-e49a502a248a = { name = "TaylorInversion", path = "T/Tay
 b538f1be-d065-4026-b484-95330fe3abdc = { name = "Whitebox", path = "W/Whitebox" }
 b53ab163-7315-5a32-b7e7-8af45be20176 = { name = "DiscreteFunctions", path = "D/DiscreteFunctions" }
 b53b4c65-9356-5827-b1ea-8c7a1a84506f = { name = "libpng_jll", path = "jll/L/libpng_jll" }
+b53d2297-9141-4d9f-81f1-04787862c2db = { name = "OrbitAl", path = "O/OrbitAl" }
 b53ef638-a7f0-46a4-97a9-16ee08a896af = { name = "FFTL", path = "F/FFTL" }
 b53f056f-43f6-4734-8d94-3aedffe6e4fb = { name = "PellsEquation", path = "P/PellsEquation" }
 b543fe20-4c68-4b5f-af79-4641a0d39826 = { name = "TimeRecords", path = "T/TimeRecords" }
