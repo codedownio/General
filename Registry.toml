@@ -579,6 +579,7 @@ some amount of consideration when choosing package names.
 09ab397b-f2b6-538f-b94a-2f83cf4a842a = { name = "StructArrays", path = "S/StructArrays" }
 09b61566-bbdb-49ee-a687-6096cc4472a0 = { name = "MonteCarloSummary", path = "M/MonteCarloSummary" }
 09b745ad-c67d-442f-94a6-c7f4d1e4d861 = { name = "Speasy", path = "S/Speasy" }
+09bbfe26-47aa-4005-a93b-5f16c5b410bf = { name = "Wavezone", path = "W/Wavezone" }
 09becab6-0636-4c23-a92a-2b3723265c31 = { name = "SOLPS2imas", path = "S/SOLPS2imas" }
 09bf9df1-bea6-4267-acd1-e930da7492cc = { name = "Corset", path = "C/Corset" }
 09c11fbc-f0d5-45fc-84dd-4606816a719d = { name = "DiskDataProviders", path = "D/DiskDataProviders" }
@@ -1345,6 +1346,7 @@ some amount of consideration when choosing package names.
 164e3b87-dc46-4cbc-97a6-5b310108fce0 = { name = "XRootD", path = "X/XRootD" }
 1654ce90-6ed3-553a-957f-9452c3a40996 = { name = "Bits", path = "B/Bits" }
 165769d7-5ed9-41fd-9f18-b88cfb146d0e = { name = "Stonks", path = "S/Stonks" }
+1657e948-bf1b-4528-8146-2a71701d2f04 = { name = "TypstDocs", path = "T/TypstDocs" }
 165a45c3-f624-5814-8e85-3bdf39a7becd = { name = "DASKR", path = "D/DASKR" }
 1667cc47-68f3-4867-92cf-6a18fe89e349 = { name = "RTFTable", path = "R/RTFTable" }
 166911fe-1485-5b25-83ac-750489179000 = { name = "argtable_jll", path = "jll/A/argtable_jll" }
@@ -2620,6 +2622,7 @@ some amount of consideration when choosing package names.
 2c2b951e-7f1f-4197-a7e7-257a1cccf5ce = { name = "PhotonicCore", path = "P/PhotonicCore" }
 2c2e6bdd-50a7-494a-93d8-6f138df00727 = { name = "MomentumED", path = "M/MomentumED" }
 2c364e2c-59fb-59c3-96f3-194112e690e0 = { name = "HSARuntime", path = "H/HSARuntime" }
+2c39ee0e-4d4b-4c01-b2d1-d0afa8f63b50 = { name = "ErrorFunctions", path = "E/ErrorFunctions" }
 2c3d953e-07eb-42f7-9900-e75950e41d88 = { name = "GraphOptInterface", path = "G/GraphOptInterface" }
 2c3f8104-3c86-4aef-8c46-bcb72b89ed5e = { name = "MindSimulator", path = "M/MindSimulator" }
 2c470bb0-bcc8-11e8-3dad-c9649493f05e = { name = "Kronecker", path = "K/Kronecker" }
@@ -2677,6 +2680,7 @@ some amount of consideration when choosing package names.
 2d112036-d095-4a1e-ab9a-08536f3ecdbf = { name = "OrdinaryDiffEqSDIRK", path = "O/OrdinaryDiffEqSDIRK" }
 2d3116d5-4b8f-5680-861c-71f149790274 = { name = "Bridge", path = "B/Bridge" }
 2d3f9b48-ba2d-11e9-1a3f-97e029ee3d3c = { name = "OpenMDAO", path = "O/OpenMDAO" }
+2d447719-857e-46c1-9a42-11db63d1a3c6 = { name = "Hubble", path = "H/Hubble" }
 2d4b2e14-ccd6-4284-b8b0-2378ace7c126 = { name = "DiskArrayEngine", path = "D/DiskArrayEngine" }
 2d4b8d7a-02d9-40f9-9abe-9c695b77de0d = { name = "DimensionfulAngles", path = "D/DimensionfulAngles" }
 2d4f3d31-6681-40b2-b238-b8279529db51 = { name = "SteadyWaves", path = "S/SteadyWaves" }
@@ -7324,6 +7328,7 @@ some amount of consideration when choosing package names.
 7a42b37b-ed3b-477a-9848-3661f53bb718 = { name = "PairedLinkedLists", path = "P/PairedLinkedLists" }
 7a4b51ec-a40a-52db-952c-916e8965abc8 = { name = "Prodigal_jll", path = "jll/P/Prodigal_jll" }
 7a4b9400-1441-4f08-9626-3f96e0a9a29b = { name = "PowerModelsInterface", path = "P/PowerModelsInterface" }
+7a4f3b8c-9e21-4d5a-b3c6-1f8e4a2d907b = { name = "Plotato", path = "P/Plotato" }
 7a56c47d-7ab1-4e99-b0e3-2952e463d64a = { name = "LinearSolvePyAMG", path = "L/LinearSolvePyAMG" }
 7a571783-2426-4210-b64c-8cc94fde9200 = { name = "SNMRForward", path = "S/SNMRForward" }
 7a57a42e-76ec-4ea3-a279-07e840d6d9cf = { name = "AbstractPPL", path = "A/AbstractPPL" }
@@ -8305,6 +8310,7 @@ some amount of consideration when choosing package names.
 8aeb8c08-03e2-48af-80d6-b4e9d05954a5 = { name = "GalacticGCMAES", path = "G/GalacticGCMAES" }
 8aed41a2-23bd-4167-baf7-1f33f6c22702 = { name = "BallroomSkatingSystem", path = "B/BallroomSkatingSystem" }
 8aef037c-a721-4e8a-9d81-eb7093daef2c = { name = "Polymers", path = "P/Polymers" }
+8af1ee66-1bb0-4cc4-8b8b-98ac44bdf12f = { name = "DeepLab", path = "D/DeepLab" }
 8af4c0f7-917f-4a35-b394-2c380533a41c = { name = "ModernGraphs", path = "M/ModernGraphs" }
 8af83fb2-a731-493c-9049-9e19dbce6165 = { name = "QuickPOMDPs", path = "Q/QuickPOMDPs" }
 8af89139-c281-408e-bce2-3005eb87462f = { name = "FMICore", path = "F/FMICore" }
@@ -8539,6 +8545,7 @@ some amount of consideration when choosing package names.
 8f478455-a32d-4928-b0e4-72b19a7d5574 = { name = "Blake3Hash", path = "B/Blake3Hash" }
 8f4894fe-55b9-5d5d-ac02-aa6554b49763 = { name = "NoveltyColors", path = "N/NoveltyColors" }
 8f48dd54-e453-4cdc-9500-53b96149560b = { name = "Glossaries", path = "G/Glossaries" }
+8f4c1f2e-6a3d-4b71-9c05-2e7d8a1b6f34 = { name = "Mantle", path = "M/Mantle" }
 8f4cd466-d9e8-5461-9379-2aebd0b2c3e0 = { name = "KMA_jll", path = "jll/K/KMA_jll" }
 8f4d0f93-b110-5947-807f-2305c1781a2d = { name = "Conda", path = "C/Conda" }
 8f53af78-0b28-57f6-844a-4720ec1bfefc = { name = "aws_c_http_jq_jll", path = "jll/A/aws_c_http_jq_jll" }
@@ -10570,6 +10577,7 @@ b19d909c-f536-5a7e-8424-a4fb7ce1e4d7 = { name = "LuaCall", path = "L/LuaCall" }
 b19f0eae-10f4-4ff0-9df2-b48cd85f6b2e = { name = "ChromeProfileFormat", path = "C/ChromeProfileFormat" }
 b19fd437-5b3a-4cca-b199-c3ded0f20ded = { name = "KiteControllers", path = "K/KiteControllers" }
 b1a4b0ec-3354-598b-9ba1-60d5189d7354 = { name = "LCMGL", path = "L/LCMGL" }
+b1a7c3e2-4f5d-4e6a-9c8b-7d2e1f0a3b4c = { name = "RadauHP", path = "R/RadauHP" }
 b1ad91c1-539c-4ace-90bd-ea06abc420fa = { name = "PersistenceDiagramsBase", path = "P/PersistenceDiagramsBase" }
 b1af39ce-6e51-5722-b548-1afc01310642 = { name = "Markovify", path = "M/Markovify" }
 b1afcece-b80e-4563-b90e-36b4cc56d3fa = { name = "HTMLTables", path = "H/HTMLTables" }
@@ -10709,6 +10717,7 @@ b3c3ace0-ae52-54e7-9d0b-2c1406fd6b9d = { name = "RangeArrays", path = "R/RangeAr
 b3cc710f-9c33-5bdb-a03d-a94903873e97 = { name = "StaticLint", path = "S/StaticLint" }
 b3e1a4c2-6f7d-4a9e-8c1b-2d5f7a90e3c4 = { name = "ThrusterHelper", path = "T/ThrusterHelper" }
 b3e40c51-02ae-5482-8a39-3ace5868dcf4 = { name = "CFITSIO_jll", path = "jll/C/CFITSIO_jll" }
+b3e5b1b7-25c3-43e1-aa53-a808f58c84c6 = { name = "SciMLBenchmarkTools", path = "S/SciMLBenchmarkTools" }
 b3ec0f5a-9838-5c9b-9e77-5f2c6a4b089f = { name = "PTSCOTCH_jll", path = "jll/P/PTSCOTCH_jll" }
 b3eee944-c02d-431a-a26d-36d2d3c755d8 = { name = "LowPrecisionChop", path = "L/LowPrecisionChop" }
 b3f1a2c4-5d6e-4a7b-9c8d-0e1f2a3b4c5d = { name = "MRITestData", path = "M/MRITestData" }
@@ -11171,6 +11180,7 @@ bbee75d5-3cb4-4478-8ae7-eddc7864e69e = { name = "AdditiveClosuresForCAP", path =
 bbf38c07-751d-5a2b-a7fc-5c0acd9bd57e = { name = "UASM_jll", path = "jll/U/UASM_jll" }
 bbf590c4-e513-4bbe-9b18-05decba2e5d8 = { name = "OrdinaryDiffEqCore", path = "O/OrdinaryDiffEqCore" }
 bbf7d656-a473-5ed7-a52c-81e309532950 = { name = "CommonSubexpressions", path = "C/CommonSubexpressions" }
+bbfcd723-da14-4e8b-b7cd-e1801694cbd7 = { name = "Inscription", path = "I/Inscription" }
 bc03c374-6515-4bc9-983b-02908b112166 = { name = "TestContexts", path = "T/TestContexts" }
 bc04555c-6b3a-48e0-9330-69d76e9b444f = { name = "CellSegmentation", path = "C/CellSegmentation" }
 bc11bc94-475e-4eaf-ad55-de9f2e280376 = { name = "SpinnakerGUI", path = "S/SpinnakerGUI" }
@@ -13346,6 +13356,7 @@ dffb7669-8cd4-4628-99dd-7694e356ba37 = { name = "LineCableModels", path = "L/Lin
 dffbff30-506a-45ba-b474-e78cc8ad254e = { name = "EngThermBase", path = "E/EngThermBase" }
 e0036ec9-05e5-505d-a6a9-07af41c94861 = { name = "PortfolioOptimisers", path = "P/PortfolioOptimisers" }
 e003fe91-ef5c-401b-a5d0-df7fea4e158d = { name = "FuzzyCognitiveMaps", path = "F/FuzzyCognitiveMaps" }
+e0077815-f5e2-4e39-962d-fa928ae7c9d1 = { name = "Vertigo", path = "V/Vertigo" }
 e00cd5f1-6337-4131-8b37-28b2fe4cd6cb = { name = "IntegralsCuba", path = "I/IntegralsCuba" }
 e00e7eca-deca-4415-9dc4-9b3efe792c16 = { name = "AssociatedTests", path = "A/AssociatedTests" }
 e010f91f-06b9-52b3-bed3-bb1da186bddc = { name = "PLSRegressor", path = "P/PLSRegressor" }
