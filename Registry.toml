@@ -1181,6 +1181,7 @@ some amount of consideration when choosing package names.
 13650a8a-fc62-4efe-b79a-7f834fdd9eb5 = { name = "NicePipes", path = "N/NicePipes" }
 1366662e-918a-4969-8935-7dd8903d6446 = { name = "FactorLoadingMatrices", path = "F/FactorLoadingMatrices" }
 136a8f8c-c49b-4edb-8b98-f3d64d48be8f = { name = "ValueShapes", path = "V/ValueShapes" }
+13712235-2858-4fd7-90aa-6c4df06e6049 = { name = "MakieControlPlotsClient", path = "M/MakieControlPlotsClient" }
 1371226f-2bf8-5a91-99cc-70a4fbc99e18 = { name = "PhyML_jll", path = "jll/P/PhyML_jll" }
 13737630-5ab7-50a7-b423-42a4a7ec78b3 = { name = "VOLK_jll", path = "jll/V/VOLK_jll" }
 137488db-d2e6-4fb9-97f3-1e40a263e83c = { name = "Bcrypt", path = "B/Bcrypt" }
@@ -1234,6 +1235,7 @@ some amount of consideration when choosing package names.
 14449d2b-fe24-5956-b2b8-c5884298dc57 = { name = "zig_jll", path = "jll/Z/zig_jll" }
 14486370-d344-40f0-8ff9-262f8a3330be = { name = "TrustRegionMethods", path = "T/TrustRegionMethods" }
 144928dd-1f60-4b66-8c4c-f5ae7409097b = { name = "QuantumExpanders", path = "Q/QuantumExpanders" }
+14553381-1095-437c-82ce-6f40d6ca339a = { name = "StandingColumnWell", path = "S/StandingColumnWell" }
 145d500b-351c-58b3-a0aa-f5d7e249d989 = { name = "PlanarConvexHulls", path = "P/PlanarConvexHulls" }
 1463e38c-9381-5320-bcd4-4134955f093a = { name = "StatFiles", path = "S/StatFiles" }
 1465c6e1-1cbb-424f-a4d4-267027409048 = { name = "HexFITS", path = "H/HexFITS" }
@@ -3112,6 +3114,7 @@ some amount of consideration when choosing package names.
 3420f54a-cca3-5752-a4b4-c8f5453f04ac = { name = "LibAMVW_jll", path = "jll/L/LibAMVW_jll" }
 34245d11-8d86-4cc3-9865-ee17c37bff99 = { name = "ScenarioTheory", path = "S/ScenarioTheory" }
 3428059b-622b-5399-b16f-d347a77089a4 = { name = "SymEngine_jll", path = "jll/S/SymEngine_jll" }
+3428a2ea-22fa-4f1e-8362-907b59e8fde8 = { name = "GroundSourceHeatPumpDesign", path = "G/GroundSourceHeatPumpDesign" }
 343a40d9-ed99-5d34-8b56-649aaa4ecee6 = { name = "soapysdr_jll", path = "jll/S/soapysdr_jll" }
 343a5541-a696-4ae7-8102-bc61c09e1896 = { name = "FileCmp", path = "F/FileCmp" }
 343d6138-6384-4525-8bee-38906309ab36 = { name = "PeriodicArrays", path = "P/PeriodicArrays" }
@@ -11121,6 +11124,7 @@ bae27b42-c72a-5733-8f2d-201965195bfc = { name = "LoadTensorDecompositions", path
 baf65090-2b44-4d11-bff8-c4290875b87f = { name = "NaturalOptimisers", path = "N/NaturalOptimisers" }
 bafb0ae5-e5f5-5100-81b6-6a55d777c812 = { name = "GLFixedEffectModels", path = "G/GLFixedEffectModels" }
 bafbe729-afc6-5148-bb4f-226bf3d46895 = { name = "SparseGrids", path = "S/SparseGrids" }
+bb10fa4c-83a6-4385-9a0a-8a86edc06950 = { name = "XCSP3", path = "X/XCSP3" }
 bb12108a-f4ef-5f88-8ef3-0b33ff7017f1 = { name = "SBML_jll", path = "jll/S/SBML_jll" }
 bb13d32d-afbb-4581-b3da-b1545cc63733 = { name = "SeasonalStreamflowForecasts", path = "S/SeasonalStreamflowForecasts" }
 bb14ce0c-f071-543a-8ca1-cd3dc3e29ed0 = { name = "XRootD_cxxwrap_jll", path = "jll/X/XRootD_cxxwrap_jll" }
@@ -14187,6 +14191,7 @@ edfb154a-8991-4155-9628-fd26c9c32bf2 = { name = "WGPUCanvas", path = "W/WGPUCanv
 ee002675-c223-4b35-9440-54b3dbf2facf = { name = "HyperCalibration", path = "H/HyperCalibration" }
 ee02ff01-307c-5f43-b4c2-04ffc4645b0f = { name = "faust_jll", path = "jll/F/faust_jll" }
 ee04fb13-afea-4bee-b967-185145acd83e = { name = "DeepL", path = "D/DeepL" }
+ee0869f7-6b36-4356-8729-c2e7bae46043 = { name = "ImageStream", path = "I/ImageStream" }
 ee0a3090-8ee9-5cdb-b8cb-8eeba3165522 = { name = "MINLPTests", path = "M/MINLPTests" }
 ee15a35a-54c9-4a12-9721-3f3d8c2797c8 = { name = "EnsembleMCMC", path = "E/EnsembleMCMC" }
 ee17a876-90d7-4d55-b638-625859505c6a = { name = "LinComs", path = "L/LinComs" }
