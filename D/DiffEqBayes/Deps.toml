@@ -14,14 +14,18 @@ ParameterizedFunctions = "65888b18-ceab-5e60-b2b9-181511a3b968"
 
 ["0 - 3"]
 DiffEqBase = "2b5f629d-d688-5b77-993f-72d75c75574e"
-Distances = "b4f34e82-e78d-54a5-968a-f98e89d6e8f7"
 Distributions = "31c24e10-a181-5473-b8eb-7969acd0382f"
-MacroTools = "1914dd2f-81c6-5fcd-8719-6d5c9610ff09"
-Optim = "429524aa-4258-5aef-a3af-852621145aeb"
 Parameters = "d96e819e-fc66-5662-9728-84c9c7592b0a"
 RecursiveArrayTools = "731186ca-8d62-57ce-b412-fbd966d074cd"
 TransformVariables = "84d833dd-6860-57f9-a1a7-6da5db126cff"
 Turing = "fce5fe82-541a-59a6-adf8-730c64b5f9a0"
+
+["0 - 3.17.1"]
+MacroTools = "1914dd2f-81c6-5fcd-8719-6d5c9610ff09"
+Optim = "429524aa-4258-5aef-a3af-852621145aeb"
+
+["0 - 3.17.2"]
+Distances = "b4f34e82-e78d-54a5-968a-f98e89d6e8f7"
 
 ["0 - 3.3"]
 LogDensityProblems = "6fdf6af0-433a-55f7-b3ed-c6c6e0b8df7c"
@@ -34,19 +38,21 @@ StatsPlots = "f3b207a7-027a-5e70-b257-86293d7955fd"
 Mamba = "5424a776-8be3-5c5b-a13f-3551f69ba0e6"
 
 ["1.2 - 3"]
-DiffResults = "163ba53b-c6d8-5494-b064-1a9d43ac40c5"
-Distributed = "8ba89e20-285c-5b6f-9357-94700520ee1b"
 ForwardDiff = "f6369f11-7733-5829-9624-2563aa707210"
 LinearAlgebra = "37e2e46d-f89d-539d-b4ee-838fcccc9c8e"
-Missings = "e1d29d7a-bbdc-5cf2-9ac0-f12de2c33e28"
 PDMats = "90014a1f-27ba-587c-ab20-58faa44d9150"
-Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
 
 ["1.2 - 3.14.1"]
 LabelledArrays = "2ee39098-c373-598a-b85f-a56591580800"
 StructArrays = "09ab397b-f2b6-538f-b94a-2f83cf4a842a"
 
-["2 - 3"]
+["1.2 - 3.17.1"]
+DiffResults = "163ba53b-c6d8-5494-b064-1a9d43ac40c5"
+Distributed = "8ba89e20-285c-5b6f-9357-94700520ee1b"
+Missings = "e1d29d7a-bbdc-5cf2-9ac0-f12de2c33e28"
+Reexport = "189a3867-3050-52da-a836-e630ba90ab69"
+
+["2 - 3.17.1"]
 Requires = "ae029012-a4dd-5104-9daa-d747884805df"
 
 ["2.1 - 3"]
@@ -57,7 +63,7 @@ Random = "9a3f8284-a2c9-5f02-9a11-845980a1fd5c"
 ["2.26 - 3"]
 StanSample = "c1514b29-d3a0-5178-b312-660c88baa699"
 
-["2.7 - 3"]
+["2.7 - 3.17.3"]
 ModelingToolkit = "961ee093-0014-501f-94e3-6117800e7a78"
 
 ["3.1 - 3"]
@@ -77,6 +83,9 @@ Symbolics = "0c5d862f-8b57-4792-8d23-62f2024744c7"
 
 ["3.16.2 - 3"]
 DynamicPPL = "366bfd00-2699-11ea-058f-f148b4cae6d8"
+
+["3.17.4 - 3"]
+ModelingToolkitBase = "7771a370-6774-4173-bd38-47e70ca0b839"
 
 ["3.4 - 3"]
 LogDensityProblemsAD = "996a588d-648d-4e1f-a8f0-a84b347e47b1"

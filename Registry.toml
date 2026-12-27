@@ -1342,6 +1342,7 @@ some amount of consideration when choosing package names.
 162c676a-a45a-4983-ae92-c657b27fec21 = { name = "NonLocalMeans", path = "N/NonLocalMeans" }
 162efcab-a561-4df9-ac40-20243229ff2c = { name = "MultiSpacecraftAnalysis", path = "M/MultiSpacecraftAnalysis" }
 16339573-6216-525a-b38f-30b6f6b71b5f = { name = "LibGD_jll", path = "jll/L/LibGD_jll" }
+1637c927-e21a-4d7b-9ee8-52e69fe724e3 = { name = "Awkaline", path = "A/Awkaline" }
 163b9779-6631-5f90-a265-3de947924de8 = { name = "Blobs", path = "B/Blobs" }
 163ba53b-c6d8-5494-b064-1a9d43ac40c5 = { name = "DiffResults", path = "D/DiffResults" }
 164309f2-5039-4884-b6c7-6da8aa5c66ad = { name = "ShunnHamQuadrature", path = "S/ShunnHamQuadrature" }
@@ -3160,6 +3161,7 @@ some amount of consideration when choosing package names.
 34f41046-6bdb-4a9c-a4a9-19e45b4e2d17 = { name = "AngularSpectrumMethod", path = "A/AngularSpectrumMethod" }
 34f89e08-e1d5-43b4-8944-0b49ac560553 = { name = "LuxDeviceUtils", path = "L/LuxDeviceUtils" }
 34fa33c8-33e3-4e77-bac8-de592315aba2 = { name = "PlanningDomains", path = "P/PlanningDomains" }
+3503df20-c81f-4d16-a856-8ccf80a9af60 = { name = "SimpleCanvas", path = "S/SimpleCanvas" }
 35055d32-6816-4a65-8aeb-d6e3aca393e8 = { name = "KirUtil", path = "K/KirUtil" }
 350637da-6de5-484a-83f1-fb8896cd88f0 = { name = "GroundHeatExchangerTRCM", path = "G/GroundHeatExchangerTRCM" }
 3506c8fb-fa20-493b-899a-e67d94b3cb46 = { name = "IntervalCensoredMultistate", path = "I/IntervalCensoredMultistate" }
@@ -3636,6 +3638,7 @@ some amount of consideration when choosing package names.
 3c71623a-a715-5176-9801-629b201a4880 = { name = "GraphDataFrameBridge", path = "G/GraphDataFrameBridge" }
 3c80737e-c28d-49fd-9c64-d7d44b4f4ed8 = { name = "GroupNumbers", path = "G/GroupNumbers" }
 3c863552-8265-54e4-a6dc-903eb78fde85 = { name = "Graphviz_jll", path = "jll/G/Graphviz_jll" }
+3c8b1347-7800-4f25-9b74-f1909e430fcc = { name = "AoGRecipeUtil", path = "A/AoGRecipeUtil" }
 3c8cddf9-0b35-4818-b39a-cb173209c605 = { name = "QuantumChaos", path = "Q/QuantumChaos" }
 3c934f36-e25c-5265-85bb-28494e4832bb = { name = "Libassuan_jll", path = "jll/L/Libassuan_jll" }
 3c954167-71e4-4212-9688-830d6b8fcbc2 = { name = "WeatherReport", path = "W/WeatherReport" }
@@ -5213,6 +5216,7 @@ some amount of consideration when choosing package names.
 57b37032-215b-411a-8a7c-41a003a55207 = { name = "ImplicitDifferentiation", path = "I/ImplicitDifferentiation" }
 57baeb14-c09c-5c0a-afa2-fbebe617cc21 = { name = "Xorg_dri3proto_jll", path = "jll/X/Xorg_dri3proto_jll" }
 57bfcd06-606e-45d6-baf4-4ba06da0efd5 = { name = "SimplexGridFactory", path = "S/SimplexGridFactory" }
+57bff9dc-bd56-4082-8fe7-5a571b9bc3df = { name = "CallFromCalc", path = "C/CallFromCalc" }
 57c31d6b-7ec9-45e4-80ae-c449616bb020 = { name = "ToolipsMemWrite", path = "T/ToolipsMemWrite" }
 57c3d5b1-721f-43a0-b20c-e9152d812276 = { name = "LSL", path = "L/LSL" }
 57c578d5-59d4-4db8-a490-a9fc372d19d2 = { name = "HighDimPDE", path = "H/HighDimPDE" }
@@ -8276,6 +8280,7 @@ some amount of consideration when choosing package names.
 8a2d1f95-46f9-4279-b1d5-bcafb618cf2e = { name = "Panelest", path = "P/Panelest" }
 8a4e6c94-4038-4cdc-81c3-7e6ffdb2a71b = { name = "QuasiMonteCarlo", path = "Q/QuasiMonteCarlo" }
 8a5e4057-03e0-4a42-ba57-0eb88ce604f5 = { name = "PsychometricsBazzarBase", path = "P/PsychometricsBazzarBase" }
+8a5f7a4e-6f3c-4e6d-9d61-7a3c2f1b9e42 = { name = "StablecoinHotSubmit", path = "S/StablecoinHotSubmit" }
 8a639fad-7908-4fe4-8003-906e9297f002 = { name = "MCMCLogDensityProblems", path = "M/MCMCLogDensityProblems" }
 8a651d91-a9bf-46a9-bd79-85d5b70f63c4 = { name = "SimpleWorkflowRecipes", path = "S/SimpleWorkflowRecipes" }
 8a653263-a1cc-4cf9-849f-f530f6ffc800 = { name = "TagPOMDPProblem", path = "T/TagPOMDPProblem" }
@@ -8513,6 +8518,7 @@ some amount of consideration when choosing package names.
 8e910097-05db-4d5e-bf44-3d692aba33cf = { name = "Numav", path = "N/Numav" }
 8e980c4a-a4fe-5da2-b3a7-4b4b0353a2f4 = { name = "Shapefile", path = "S/Shapefile" }
 8e989ff0-3d88-8e9f-f020-2b208a939ff0 = { name = "PlutoPlotly", path = "P/PlutoPlotly" }
+8e98d9db-b843-462b-80c6-79e9ea633dd0 = { name = "ExplainableBoosting", path = "E/ExplainableBoosting" }
 8e9d28ce-e483-4ef7-bfd9-45b8fef6369c = { name = "SPICEKernels", path = "S/SPICEKernels" }
 8e9d5576-ec03-11e9-187e-e534548435ab = { name = "CryptoMiniSat", path = "C/CryptoMiniSat" }
 8e9d65e3-b2b8-5a9c-baa2-617b4576f0b9 = { name = "libflame_jll", path = "jll/L/libflame_jll" }
@@ -9325,6 +9331,7 @@ some amount of consideration when choosing package names.
 9d24351c-2990-5e1b-a277-04c4b809c898 = { name = "Dolo", path = "D/Dolo" }
 9d29842c-ecb8-4973-b1e9-a27b1157504e = { name = "FastAlmostBandedMatrices", path = "F/FastAlmostBandedMatrices" }
 9d33f173-f162-446b-a684-c368130999bf = { name = "RestInterfaces", path = "R/RestInterfaces" }
+9d33f818-c02d-4e4e-80e5-95f98363e87e = { name = "ONNXExport", path = "O/ONNXExport" }
 9d36f3b5-8124-4f7e-bcda-df733105c718 = { name = "DrillHoles", path = "D/DrillHoles" }
 9d391c44-9e33-4973-a6cd-c9dd346bb47a = { name = "FinancialSymbology", path = "F/FinancialSymbology" }
 9d3c5eb1-403b-401b-8c0f-c11105342e6b = { name = "GalacticOptimJL", path = "G/GalacticOptimJL" }
