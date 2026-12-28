@@ -175,6 +175,10 @@
   git-tree-sha1 = "3b5a33517a862d32562658f9186838616b09f753"
   nix-sha256 = "0rzqa17q8zzxxw8kn43482aslipncrqqc7di6zyl4z058k41ppjw"
 
+["15.0.7+14"]
+  git-tree-sha1 = "d54654db1a2ec3ba956b79291fbe24b41ad06fe5"
+  nix-sha256 = "0xryjcr9wk7kj1qs5m5cpyr87snvghjbcg59dq8ybgpbyjvcbz8b"
+
 ["15.0.7+2"]
   git-tree-sha1 = "5970e84bd08469b009d0b92c80972a04ae96b88a"
   nix-sha256 = "06s0q39j3fdjxxzkb06h5mbyswlb5paaaqz7f9xdqbyam7snqms6"
@@ -279,6 +283,14 @@
   git-tree-sha1 = "f7ca57cade95f0c906260bcc4bf317e5e31a81ca"
   nix-sha256 = "0x4gswd45k38pm8b92d8jkd9g6mq7w9b73j4s8rgg1mjlclqgpaa"
 
+["18.1.7+6"]
+  git-tree-sha1 = "97640cd6bf5dc954d41b25262955d46c90493f1b"
+  nix-sha256 = "1i521k1a9pv0i7h9nhap3d8dqm69zpiln8qsjl7p1zqxf1q9f0iq"
+
+["18.1.7+7"]
+  git-tree-sha1 = "784487faace7dae1eeb7057a4073bd5f702db04b"
+  nix-sha256 = "1xi7cjwibbafwc9s2imb5kd7rv9x80gxa3vdli5b5js79ba9hr63"
+
 ["19.1.1+0"]
   git-tree-sha1 = "efec8552389158f1604a906b0218d20e555e6923"
   nix-sha256 = "1zq21q9n62g0xshzrg83jla1wh6k7fy4rsm784s7ww43d4yp1ayq"
@@ -318,6 +330,10 @@
 ["20.1.8+4"]
   git-tree-sha1 = "b5f69e58648fde34dc76921c062ce9166ea7217e"
   nix-sha256 = "14ycsisr24wakhjnladdjf4fabs501ics0jcfs2w73dkyw4hzi1q"
+
+["20.1.8+5"]
+  git-tree-sha1 = "9ee2d8dd0c4c1883f612ebe958002b1b9adc3f9c"
+  nix-sha256 = "0jchrgzq3830252ipfsszb5yaynb8h6kfxw66inyb8bnkgr097g4"
 
 ["21.1.2+0"]
   git-tree-sha1 = "18aec222aa5f605cce5012fdc3e04768060037a4"
