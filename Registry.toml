@@ -814,6 +814,7 @@ some amount of consideration when choosing package names.
 0d84ce59-e78b-5c9a-b954-3a5400d7f6ed = { name = "ExprOptimization", path = "E/ExprOptimization" }
 0d879ee6-e5ed-4b6f-b65c-f78122b59944 = { name = "DINCAE", path = "D/DINCAE" }
 0d8a7629-d82b-587d-918a-5ef219d77cd9 = { name = "QpidProton_jll", path = "jll/Q/QpidProton_jll" }
+0d8c3883-a37e-4d8e-8d5b-e74f8baf80d8 = { name = "StacKK", path = "S/StacKK" }
 0d8fc150-4032-4b6e-9540-20efcb304861 = { name = "SpineOpt", path = "S/SpineOpt" }
 0d9b3ab0-6bba-4aec-9705-ee0b94608ce2 = { name = "TwoDotsModels", path = "T/TwoDotsModels" }
 0da941aa-91b6-4cc4-98e3-d6ba47d3ded9 = { name = "FlexibleFunctors", path = "F/FlexibleFunctors" }
@@ -3318,6 +3319,7 @@ some amount of consideration when choosing package names.
 3738f2fa-2244-4e2d-ac48-d4c5041abf79 = { name = "YamDB", path = "Y/YamDB" }
 3743d7c0-8adf-11ea-380b-7d33b0ecc1da = { name = "P4est_wrapper", path = "P/P4est_wrapper" }
 374a444c-c624-4b44-9de1-37c0fe7c6d41 = { name = "SoilWater_ToolBox", path = "S/SoilWater_ToolBox" }
+374d2b58-edf9-4f97-868a-42ae1c074d0a = { name = "UnitSphericalGeometryCore", path = "U/UnitSphericalGeometryCore" }
 37516f07-4740-538e-b7cb-eec320f4a184 = { name = "Hanabi_jll", path = "jll/H/Hanabi_jll" }
 3756410d-ab6e-41a2-9897-9aa267a7ef31 = { name = "StableDistributions", path = "S/StableDistributions" }
 37591b3e-a3c2-50e0-b676-8bc36018f336 = { name = "lttng_tools_jll", path = "jll/L/lttng_tools_jll" }
@@ -8546,6 +8548,7 @@ some amount of consideration when choosing package names.
 8ef5c10a-4ca3-437f-8af5-b84d8af36df0 = { name = "BeamTracking", path = "B/BeamTracking" }
 8ef5fce9-1516-4e06-b171-18cb54ddb04b = { name = "ReplGPT", path = "R/ReplGPT" }
 8efc31e9-3fb0-4277-b18c-5a3d5d07abad = { name = "SplittableRandoms", path = "S/SplittableRandoms" }
+8eff2080-dfa5-55ce-9f09-9d8d12b2a0cb = { name = "Ciro_jll", path = "jll/C/Ciro_jll" }
 8f03c58b-bd97-4933-a826-f71b64d2cca2 = { name = "Effects", path = "E/Effects" }
 8f0b679f-44a1-4a38-8011-253e3a78fd39 = { name = "TidierText", path = "T/TidierText" }
 8f0c9a34-6c1e-4f7b-9d2a-3e5b7c1d9f42 = { name = "EarthSciASTDiff", path = "E/EarthSciASTDiff" }
@@ -8771,6 +8774,7 @@ some amount of consideration when choosing package names.
 92c85e6c-cbff-5e0c-80f7-495c94daaecd = { name = "GSL", path = "G/GSL" }
 92cbe1ac-9c24-436b-b0c9-5f7317aedcd5 = { name = "IntervalLinearAlgebra", path = "I/IntervalLinearAlgebra" }
 92d184ee-bd0d-43d0-b768-a20943f3d1e3 = { name = "CompileTraces", path = "C/CompileTraces" }
+92d21c81-0b52-4009-8238-f3f47393780a = { name = "SIRGrad", path = "S/SIRGrad" }
 92d709cd-6900-40b7-9082-c6be49f344b6 = { name = "IrrationalConstants", path = "I/IrrationalConstants" }
 92d88b90-fb16-475b-94b1-bf26618d6898 = { name = "IceCubePublicDataReader", path = "I/IceCubePublicDataReader" }
 92e0b95a-4011-435a-96f4-10064551ddbe = { name = "IPUToolkit", path = "I/IPUToolkit" }
@@ -9031,6 +9035,7 @@ some amount of consideration when choosing package names.
 97b37015-0fed-46c1-ba38-d7aadc46d7e9 = { name = "STDFormat", path = "S/STDFormat" }
 97bc56f7-b146-5eb0-9ba6-f74d48471a93 = { name = "aws_lc_jll", path = "jll/A/aws_lc_jll" }
 97be0fec-884d-58b1-bbbf-0a8836650f3e = { name = "libwinit_jll", path = "jll/L/libwinit_jll" }
+97bef6ac-f0d5-476a-827f-d1c55abd1767 = { name = "DataRetrieval", path = "D/DataRetrieval" }
 97bfbf95-b26f-4f60-9525-b5a468fedbf5 = { name = "ForecastData", path = "F/ForecastData" }
 97c03b9e-ae33-4d5f-8ece-bcfaf14c1907 = { name = "MultiDimensionalBisectionMethod", path = "M/MultiDimensionalBisectionMethod" }
 97c1335a-c9c5-57fe-bc5d-ec35cebe8660 = { name = "JSExpr", path = "J/JSExpr" }
@@ -9047,6 +9052,7 @@ some amount of consideration when choosing package names.
 9808408f-4dbc-47e4-913c-6068b950e289 = { name = "IncrementalInferenceTypes", path = "I/IncrementalInferenceTypes" }
 98105f81-4425-4516-93fd-1664fb551ab6 = { name = "LoggingFormats", path = "L/LoggingFormats" }
 981663e8-0c94-46dd-b2cf-efc8480900ec = { name = "FastGeoProjections", path = "F/FastGeoProjections" }
+98167824-c036-4a36-8f7d-650ae2956a16 = { name = "ExchangeClearing", path = "E/ExchangeClearing" }
 9819f967-4574-4d9d-b214-002eeba273d9 = { name = "DifferentialRiccatiEquations", path = "D/DifferentialRiccatiEquations" }
 981d1d27-644d-49a2-9326-4793e63143c3 = { name = "TriplotBase", path = "T/TriplotBase" }
 9828b13b-9cf9-4ed3-a262-66ff2e7f23f2 = { name = "QuandlAccess", path = "Q/QuandlAccess" }
@@ -11444,6 +11450,7 @@ bf3818bd-b6bb-4954-8baa-32c32282e633 = { name = "MolecularGraphKernels", path = 
 bf3a9e68-ca66-4981-8178-9d71c4f8abaa = { name = "ToolipsServables", path = "T/ToolipsServables" }
 bf3ac11c-603e-589e-b4b7-e696ac65aa4a = { name = "Qt5QuickControls2_jll", path = "jll/Q/Qt5QuickControls2_jll" }
 bf3e78b0-7d74-48a5-b855-9609533b56a5 = { name = "ProbNumDiffEq", path = "P/ProbNumDiffEq" }
+bf42099b-6274-40f2-a94d-272408263a4f = { name = "SpatialTreeInterface", path = "S/SpatialTreeInterface" }
 bf4720bc-e11a-5d0c-854e-bdca1663c893 = { name = "AssetRegistry", path = "A/AssetRegistry" }
 bf482c3c-1fb1-5ac1-9020-eab415496de8 = { name = "RTCB_jll", path = "jll/R/RTCB_jll" }
 bf4a7d2c-6958-4c00-8946-baf74e22a0dc = { name = "VectorSphericalWaves", path = "V/VectorSphericalWaves" }
@@ -12446,6 +12453,7 @@ d08c7759-00c5-4da6-80f1-3e02eb36f3f0 = { name = "HardwareLoopProtocol", path = "
 d0903492-03b1-4f76-bdfa-f29fa67f03a6 = { name = "MotivicHomotopy", path = "M/MotivicHomotopy" }
 d091dd56-f8c5-469d-b7f7-ff847498145f = { name = "AttributeGraphs", path = "A/AttributeGraphs" }
 d091e8ba-531a-589c-9de9-94069b037ed8 = { name = "Xorg_libXfixes_jll", path = "jll/X/Xorg_libXfixes_jll" }
+d09cf568-cd5f-4b72-9d5e-40ea675d8ca1 = { name = "CoastalFlood", path = "C/CoastalFlood" }
 d0a0d62e-5946-5252-a47a-59d54c8a5a63 = { name = "Sollya_jll", path = "jll/S/Sollya_jll" }
 d0a94e12-2f58-5ad4-a7be-b35833414070 = { name = "libsie_z_jll", path = "jll/L/libsie_z_jll" }
 d0b46c7b-8a8f-4d20-a1b4-6e9a4a1e4e5f = { name = "IRBEM", path = "I/IRBEM" }
@@ -12708,6 +12716,7 @@ d4954a42-a18b-4f81-bb79-24f1192c93d8 = { name = "Sherlogs", path = "S/Sherlogs" 
 d496a93d-167e-4197-9f49-d3af4ff8fe40 = { name = "SeawaterPolynomials", path = "S/SeawaterPolynomials" }
 d4999880-6331-4276-8b7d-7ee1f305cff8 = { name = "QRDecoders", path = "Q/QRDecoders" }
 d49c3b98-12bb-537a-8c40-37c13654c7f4 = { name = "StanRun", path = "S/StanRun" }
+d49d7fa9-6d5d-4c43-8d68-851d0f50f5ef = { name = "LibOQS", path = "L/LibOQS" }
 d49dbf32-c5c2-4618-8acc-27bb2598ef2d = { name = "WeightInitializers", path = "W/WeightInitializers" }
 d4a0f349-cd98-4799-b7a0-96cbe38b225a = { name = "Relucent", path = "R/Relucent" }
 d4a7d00b-0e68-4c54-830d-611b26b28009 = { name = "MultifractalTools", path = "M/MultifractalTools" }
