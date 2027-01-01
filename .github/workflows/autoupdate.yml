@@ -13,7 +13,7 @@ jobs:
       contents: write
 
     steps:
-    - uses: actions/checkout@v3
+    - uses: actions/checkout@v4
       with:
         repository: "CodeDownIO/registry2nix"
         ref: "de413d6e7901cefbf3a3617e97a01670b5801f5e"
@@ -48,13 +48,13 @@ jobs:
         stack install --system-ghc
 
     - name: Check out latest JuliaRegistries/General repo
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4
       with:
         repository: "JuliaRegistries/General"
         path: JuliaRegistriesGeneral
 
     - name: Check out latest CodeDownIO/General repo
-      uses: actions/checkout@v3
+      uses: actions/checkout@v4
       with:
         repository: "CodeDownIO/General"
         path: CodeDownIOGeneral
