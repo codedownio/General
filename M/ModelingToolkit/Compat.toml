@@ -243,9 +243,6 @@ Graphs = "1.5.2 - 1"
 ["10.8 - 11.26"]
 DifferentiationInterface = "0.6.47 - 0.7"
 
-[11]
-BlockArrays = "1.9.3 - 1"
-
 ["11 - 11.2"]
 ModelingToolkitBase = "1 - 1.41"
 
@@ -260,6 +257,9 @@ PreallocationTools = "0.4.27 - 0.4"
 
 ["11 - 11.48"]
 REPL = "1"
+
+["11 - 11.50.2"]
+BlockArrays = "1.9.3 - 1"
 
 ["11.0"]
 ModelingToolkitTearing = "1"
